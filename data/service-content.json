@@ -214,5 +214,41 @@
       {"question": "Eşyalı evde boya yapılırken neler planlanmalı?", "answer": "Eşyaların taşınması veya toplanması, zemin ve eşya koruması, oda sırası ve kullanım düzeni önceden konuşulmalıdır. Bu hazırlıkların kim tarafından yapılacağı teklifte netleştirilir."},
       {"question": "Boya badana kaç gün sürer?", "answer": "Süre; alan, hazırlık ve tamir ihtiyacı, eşya durumu, ürünlerin kuruma aralıkları ve uygulama kapsamına göre değişir. Takvim, işin ayrıntıları değerlendirildikten sonra belirlenir."}
     ]
+  },
+  "tadilat-dekorasyon": {
+    "intro": "Bir odanın yenilenmesinden komple daire, ev veya iş yeri tadilatına kadar birden fazla iş kaleminin birlikte yürüdüğü işlerde sıralama ve kapsam belirleyicidir. Eskişehir tadilat ve dekorasyon talebinizde yenilenecek alanları, mevcut durumu ve beklentinizi paylaşın; söküm, kaba işler, yüzey hazırlığı ve son kat uygulamalarını tek bir plan içinde birlikte netleştirelim.",
+    "description": "Eskişehir tadilat ve dekorasyon: anahtar teslim daire, ev ve iş yeri yenileme, iç ve dış dekorasyon, çeşitli inşaat işleri. İlçe ve kapsam bilgisiyle teklif isteyin.",
+    "scope_title": "Tadilat ve dekorasyon işinde hangi uygulamalar değerlendirilir?",
+    "scope": [
+      "Daire, müstakil ev, ofis ve dükkânlarda anahtar teslim tadilat ve iç dekorasyon",
+      "Banyo ve mutfak yenilemede söküm, duvar, sıva, fayans ve boya işlerinin birlikte planlanması",
+      "Dış cephe onarımı, sıva ve boya ile dış mekân yenileme çalışmaları",
+      "Bölme duvar, şap, beton ve onarım gibi çeşitli inşaat işleri"
+    ],
+    "detail": "Komple tadilatta işlerin sırası sonucu doğrudan etkiler: söküm ve kaba işler tamamlanmadan ince işlere, yüzeyler kurumadan boyaya geçilmemelidir. Elektrik, sıhhi tesisat, doğrama veya mobilya gibi kalemlerin teklif kapsamında olup olmadığı ayrıca konuşulmalıdır. Taşıyıcı elemanlara müdahale, cephe değişikliği veya ruhsat gerektirebilecek işler uygulamadan önce ilgili uzman ve kurumlarla değerlendirilmelidir.",
+    "process": [
+      {"title": "İhtiyacın ve alanın değerlendirilmesi", "text": "Yenilenecek alanlar, mevcut durum, beklenti ve öncelikler konuşulur. Fotoğraflar ve yaklaşık ölçüler ilk değerlendirmeyi kolaylaştırır; kapsamlı işlerde yerinde inceleme planlanır."},
+      {"title": "Kapsam, iş sırası ve malzeme planı", "text": "Hangi iş kalemlerinin dahil olduğu, işlerin sırası, malzeme seçimi ve temin sorumluluğu netleştirilir. Kapsam dışında kalan kalemler açıkça belirtilir."},
+      {"title": "Uygulama ve teslim", "text": "İşler planlanan sırayla yürütülür. Uygulama sırasında ortaya çıkan ek ihtiyaçlar yapılmadan önce görüşülür; teslimde alan birlikte kontrol edilir."}
+    ],
+    "pricing": [
+      "Yenilenecek alanın büyüklüğü ve dahil edilecek iş kalemlerinin sayısı",
+      "Söküm, moloz ve hazırlık işlerinin kapsamı",
+      "Mevcut yüzeylerin, zeminin ve tesisatın durumu",
+      "Seçilecek malzemelerin sınıfı ve temin sorumluluğu",
+      "Kat, asansör, taşıma ve çalışma saatleri gibi erişim koşulları"
+    ],
+    "preparation": [
+      "Yenilemek istediğiniz odaları veya alanları ve yaklaşık metrekareyi listeleyin.",
+      "Mevcut durumu gösteren fotoğrafları ve varsa beğendiğiniz örnekleri hazırlayın.",
+      "Hangi işlerin teklife dahil olmasını istediğinizi ve malzemeyi kimin temin edeceğini belirtin.",
+      "Alanın tadilat sırasında kullanılıp kullanılmayacağını ve hedeflediğiniz zaman aralığını paylaşın."
+    ],
+    "district_note": "Tadilat ve dekorasyon talebinizde yenilenecek alanları, yapının türünü, bulunduğu katı ve dahil olmasını istediğiniz iş kalemlerini belirtin. İlçe ve mahalle bilgisiyle birlikte taşıma, moloz ve çalışma saati koşullarını paylaşmanız keşif ve teklif planını kolaylaştırır.",
+    "faqs": [
+      {"question": "Anahtar teslim tadilat neleri kapsar?", "answer": "Kapsam her işte ayrı belirlenir. Söküm, duvar, sıva, alçı, fayans ve boya gibi kalemler birlikte planlanabilir; elektrik, tesisat, doğrama veya mobilya gibi işlerin dahil olup olmadığı teklifte açıkça yazılmalıdır."},
+      {"question": "Tadilat ne kadar sürer?", "answer": "Süre; alanın büyüklüğüne, iş kalemlerinin sayısına, kuruma sürelerine ve malzeme teminine göre değişir. İş sırası ve tahmini takvim, kapsam netleştikten sonra görüşülür."},
+      {"question": "Tadilat sırasında evde yaşamaya devam edebilir miyim?", "answer": "İşin kapsamına bağlıdır. Tek oda veya sınırlı alan yenilemelerinde çoğu zaman mümkündür; söküm, banyo ve mutfak yenileme gibi toz ve su kesintisi gerektiren işlerde alanın kullanımı kısıtlanabilir. Bu durum planlama aşamasında konuşulur."}
+    ]
   }
 }

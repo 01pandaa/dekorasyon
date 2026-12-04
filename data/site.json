@@ -4,13 +4,24 @@
   "custom_domain": "www.yapidekorasyon.online",
   "region": "Eskişehir",
   "indexable": true,
-  "content_updated": "2026-09-17",
+  "content_updated": "2026-12-04",
   "tagline": "Sağlam işçilik, temiz teslim.",
-  "description": "Eskişehir ve ilçelerinde fayans, duvar, çatı, karasıva, alçı ve boya işleri için planlı yapı dekorasyon hizmetleri.",
+  "description": "Eskişehir Odunpazarı, Tepebaşı ve tüm ilçelerde fayans, duvar, çatı, karasıva, alçı, boya badana ile tadilat ve dekorasyon işleri. İşinizi anlatın, teklif isteyin.",
   "phone": "05433719972",
   "whatsapp": "05433719972",
   "email": "",
   "address": "",
+  "founder": {
+    "name": "Mehmet Şefik Ağaç",
+    "job_title": "CEO / Kurucu",
+    "role": "Kurucu · Proje Yönetimi Lideri",
+    "bio": "Eskişehir Yapı Dekorasyon’un kurucusu Mehmet Şefik Ağaç, işlerin planlamasını ve proje yönetimini yürütür. Teklif görüşmesinden teslime kadar kapsam, malzeme ve çalışma takvimiyle ilgili sorularınız için muhatabınız bellidir.",
+    "pledges": [
+      "İşin kapsamı, hazırlık ve tamamlayıcı işler teklif aşamasında açıkça konuşulur.",
+      "Malzeme seçimi ve temin sorumluluğu işe başlamadan netleştirilir.",
+      "Çalışma planı ve teslim kapsamı baştan belirlenir."
+    ]
+  },
   "services": [
     {
       "slug": "fayans-ustasi",
@@ -20,7 +31,8 @@
         "fayansçı",
         "fayans döşeme ustası",
         "fayans ustası önerisi"
-      ]
+      ],
+      "label": "Fayans"
     },
     {
       "slug": "duvar-ustasi",
@@ -30,7 +42,8 @@
         "duvarcı",
         "duvar yapımı",
         "duvar onarımı"
-      ]
+      ],
+      "label": "Duvar"
     },
     {
       "slug": "cati-ustasi",
@@ -40,7 +53,8 @@
         "çatı ustası",
         "çatı tamiri",
         "çatı yenileme"
-      ]
+      ],
+      "label": "Çatı"
     },
     {
       "slug": "alci-ustasi",
@@ -50,7 +64,8 @@
         "alçı sıva",
         "alçıpan uygulaması",
         "alçı ustası"
-      ]
+      ],
+      "label": "Alçı"
     },
     {
       "slug": "karasiva-ustasi",
@@ -61,7 +76,8 @@
         "kara sıva ustası",
         "kaba sıva ustası",
         "çimento sıva ustası"
-      ]
+      ],
+      "label": "Karasıva"
     },
     {
       "slug": "boya-badana-ustasi",
@@ -71,6 +87,21 @@
         "boyacı",
         "boya ustası",
         "boya badana"
+      ],
+      "label": "Boya"
+    },
+    {
+      "slug": "tadilat-dekorasyon",
+      "name": "Tadilat ve Dekorasyon",
+      "label": "Dekorasyon",
+      "short": "Anahtar teslim iç ve dış dekorasyon, komple tadilat ve çeşitli inşaat işleri.",
+      "aliases": [
+        "anahtar teslim tadilat",
+        "ev tadilatı",
+        "daire tadilatı",
+        "iç dekorasyon",
+        "dış cephe yenileme",
+        "inşaat işleri"
       ]
     }
   ]

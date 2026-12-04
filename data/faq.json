@@ -1,7 +1,11 @@
 [
   {
     "question": "Eskişehir'de hangi yapı dekorasyon hizmetleri veriliyor?",
-    "answer": "Fayans döşeme ve yenileme, duvar işleri, çatı bakım ve onarımı, karasıva, alçı uygulamaları ile boya badana talepleri için iletişime geçebilirsiniz. Yapılacak işin kapsamı, alanın durumu ve malzeme seçimi teklif öncesinde netleştirilir."
+    "answer": "Fayans döşeme ve yenileme, duvar işleri, çatı bakım ve onarımı, karasıva, alçı uygulamaları, boya badana ile tadilat ve dekorasyon talepleri için iletişime geçebilirsiniz. Yapılacak işin kapsamı, alanın durumu ve malzeme seçimi teklif öncesinde netleştirilir."
+  },
+  {
+    "question": "Eskişehir'de hangi ilçelere hizmet veriliyor?",
+    "answer": "Odunpazarı ve Tepebaşı ile birlikte Alpu, Beylikova, Çifteler, Günyüzü, Han, İnönü, Mahmudiye, Mihalgazi, Mihalıççık, Sarıcakaya, Seyitgazi ve Sivrihisar için teklif talebi alınır. Hizmet uygunluğu ve çalışma takvimi, işin kapsamına ve mahalleye göre görüşmede teyit edilir."
   },
   {
     "question": "Fayans ustası ararken nelere dikkat etmeliyim?",
@@ -38,6 +42,10 @@
   {
     "question": "Malzemeyi usta mı, müşteri mi temin eder?",
     "answer": "Malzeme temini işin kapsamına, ürün tercihine ve teklif anlaşmasına göre değişebilir. Kullanılacak malzemeler ve temin sorumluluğu işe başlamadan önce açıkça belirtilmelidir."
+  },
+  {
+    "question": "Birden fazla işi birlikte yaptırabilir miyim?",
+    "answer": "Evet. Fayans, sıva, alçı ve boya gibi birbirini izleyen işler tadilat ve dekorasyon kapsamında tek bir plan içinde değerlendirilebilir. Hangi kalemlerin dahil olduğu ve işlerin sırası teklif öncesinde netleştirilir."
   },
   {
     "question": "Yapı dekorasyon işinin süresi ne kadar sürer?",

@@ -475,3 +475,31 @@ button { cursor: pointer; }
   html { scroll-behavior: auto; }
   .button, .card, .floating-button { transition: none; }
 }
+
+/* Kurucu bölümü ve yerel notlar */
+.cards { grid-template-columns: repeat(4, 1fr); }
+.local-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 28px; }
+.local-note { padding: 22px 24px; background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--orange); border-radius: 6px 16px 16px 6px; }
+.local-note h3 { margin: 0 0 8px; }
+.local-note p { margin: 0; color: var(--ink-soft); font-size: .93rem; }
+.founder-section { background: var(--ink); color: #f8f1e7; }
+.founder-grid { display: grid; grid-template-columns: auto 1fr; gap: 44px; align-items: start; }
+.founder-badge { width: 128px; height: 128px; display: grid; place-items: center; border-radius: 50%; background: var(--orange); color: #fff; font: 800 2rem/1 Manrope, sans-serif; letter-spacing: .02em; }
+.founder-section .section-kicker { color: #ffc27b; }
+.founder-section h2 { color: #fff8ed; }
+.founder-role { margin: 8px 0 0; color: #d9c9b2; font-weight: 600; }
+.founder-section .lead { color: #d9e1d8; max-width: 720px; }
+.founder-section .check-list { max-width: 720px; }
+.founder-section .button.secondary { color: #fff8ed; border-color: rgba(255,255,255,.35); }
+@media (max-width: 980px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .local-notes { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .founder-grid { grid-template-columns: 1fr; gap: 24px; }
+  .founder-badge { width: 88px; height: 88px; font-size: 1.4rem; }
+}
+@media (max-width: 420px) {
+  .cards { grid-template-columns: 1fr; }
+}

@@ -14,12 +14,12 @@ Python 3.10 veya üzeri yeterlidir; harici Python paketi gerekmez.
     node --check assets/script.js
     node scripts/check_interactions.mjs
 
-Çıktı: 92 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
+Çıktı: 107 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
 dist/ derleme çıktısıdır; kaynak kontrolüne eklenmez.
 
 ## İçerik dosyaları
 
-- data/site.json: marka, alan adı, mevcut telefon/WhatsApp ve altı hizmet.
+- data/site.json: marka, alan adı, mevcut telefon/WhatsApp, kurucu bilgisi (founder) ve yedi hizmet.
 - data/service-content.json: her hizmetin kapsamı, süreç, fiyat etkenleri, hazırlık bilgisi ve özel soruları.
 - data/locations.json: mevcut 14 ilçe. İlçe sayfasının bulunması, her mahallede koşulsuz hizmet garantisi anlamına gelmez; uygunluk görüşmede teyit edilir.
 - data/faq.json: ana sayfa ve SSS yanıtları.
@@ -47,6 +47,16 @@ Telefon: 0543 371 99 72. Telefon bağlantılarında +905433719972, WhatsApp bağ
 - Karasıva ustası altıncı ana hizmet olarak eklendi.
 - Eskişehir karasıva ustası ana hizmet sayfası ile 14 ilçe için ayrı karasıva sayfaları üretime alındı.
 - Ana sayfa, teklif formu, ilçe bağlantıları, SSS, yapılandırılmış veri ve sitemap karasıva hizmetini kapsayacak şekilde güncellendi.
+
+## 4 Aralık 2026 düzenlemesi
+
+- Tadilat ve Dekorasyon yedinci ana hizmet olarak eklendi; ana hizmet sayfası ve 14 ilçe sayfası üretime alındı (92 → 107 sayfa).
+- Ana sayfaya kurucu bölümü (#kurucu) eklendi. Metin data/site.json içindeki founder alanından gelir; deneyim yılı, referans gibi bilgiler yalnızca işletme doğruladıktan sonra eklenmelidir.
+- Yapılandırılmış veri: Organization yerine GeneralContractor (HomeAndConstructionBusiness ek türüyle), ana sayfada ilçe bazlı areaServed, hizmet kataloğu ve kurucu için Person (jobTitle: CEO / Kurucu, worksFor) eklendi. Açık adres ve çalışma saati hâlâ yok; yalnızca il bilgisi yazıldı.
+- Ana hizmet sayfalarında görünen sorular için FAQPage verisi eklendi.
+- Tüm sayfalara og:image, Twitter Card ve theme-color etiketleri eklendi (assets/og-image.png).
+- Ana sayfaya Odunpazarı, Tepebaşı ve diğer ilçeler için yerel not blokları, SSS'ye iki yeni soru eklendi.
+- Hizmet etiketleri (footer, giriş kartı) artık data/site.json içindeki label alanından üretilir.
 
 ## Ölçüm ve eksik işletme bilgileri
 
