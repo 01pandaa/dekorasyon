@@ -14,12 +14,12 @@ Python 3.10 veya üzeri yeterlidir; harici Python paketi gerekmez.
     node --check assets/script.js
     node scripts/check_interactions.mjs
 
-Çıktı: 107 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
+Çıktı: 123 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
 dist/ derleme çıktısıdır; kaynak kontrolüne eklenmez.
 
 ## İçerik dosyaları
 
-- data/site.json: marka, alan adı, mevcut telefon/WhatsApp, kurucu bilgisi (founder) ve yedi hizmet.
+- data/site.json: marka, alan adı, mevcut telefon/WhatsApp, kurucu bilgisi (founder) ve sekiz hizmet.
 - data/service-content.json: her hizmetin kapsamı, süreç, fiyat etkenleri, hazırlık bilgisi ve özel soruları.
 - data/locations.json: mevcut 14 ilçe. İlçe sayfasının bulunması, her mahallede koşulsuz hizmet garantisi anlamına gelmez; uygunluk görüşmede teyit edilir.
 - data/faq.json: ana sayfa ve SSS yanıtları.
@@ -63,6 +63,8 @@ Telefon: 0543 371 99 72. Telefon bağlantılarında +905433719972, WhatsApp bağ
 
 - Rehber yazıları eklendi: data/articles.json içindeki her kayıt kendi sayfasını üretir (107 → 108 sayfa). İlk yazı: /eskisehir-kaba-insaat-kalip-duvar-orme/.
 - Yazılar ana sayfada #rehber bölümünde, menüde ve related_services içinde geçen hizmet sayfalarının yan kutusunda bağlanır; Article yapılandırılmış verisi ve sitemap kaydı (yazının kendi tarihiyle) üretilir.
+- Kaba İnşaat sekizinci ana hizmet olarak eklendi (kalıp, demir donatı, tuğla ve ytong duvar örme); ana hizmet sayfası ve 14 ilçe sayfası üretime alındı (108 → 123 sayfa).
+- Türkçe küçük harf dönüşümü düzeltildi (İ → i); "Çatı İşleri" ilçe sayfalarındaki hatalı karakter giderildi.
 - Yeni yazı için data/articles.json içine slug, title, short_title, description, summary, published, related_services ve blocks (p, h2, ul, ol) alanlarıyla kayıt ekleyin.
 
 ## Ölçüm ve eksik işletme bilgileri

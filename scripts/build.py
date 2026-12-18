@@ -32,6 +32,10 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
+def tr_lower(value):
+    return str(value).replace("İ", "i").replace("I", "ı").lower()
+
+
 def route_url(path=""):
     clean = path.strip("/")
     return "/" if not clean else "/" + clean + "/"
@@ -52,7 +56,7 @@ def asset_url(name):
 
 
 def icon_for(slug):
-    return {"fayans-ustasi": "▦", "duvar-ustasi": "▤", "cati-ustasi": "⌂", "alci-ustasi": "◈", "karasiva-ustasi": "▧", "boya-badana-ustasi": "◒", "tadilat-dekorasyon": "◧"}[slug]
+    return {"fayans-ustasi": "▦", "duvar-ustasi": "▤", "kaba-insaat": "▩", "cati-ustasi": "⌂", "alci-ustasi": "◈", "karasiva-ustasi": "▧", "boya-badana-ustasi": "◒", "tadilat-dekorasyon": "◧"}[slug]
 
 
 def service_labels():
@@ -60,7 +64,7 @@ def service_labels():
 
 
 def service_names_sentence():
-    names = [s.get("label", s["name"]).lower() for s in services]
+    names = [tr_lower(s.get("label", s["name"])) for s in services]
     return ", ".join(names[:-1]) + " ve " + names[-1]
 
 
@@ -77,7 +81,7 @@ def phone_display():
 def whatsapp_url(service=None, district=None, path=""):
     subject = service["name"] if service else "yapı dekorasyon işleri"
     place = district["name"] if district else region["name"]
-    message = f'Merhaba, {place} için {subject.lower()} hakkında bilgi ve teklif almak istiyorum.\nSayfa: {canonical(path)}'
+    message = f'Merhaba, {place} için {tr_lower(subject)} hakkında bilgi ve teklif almak istiyorum.\nSayfa: {canonical(path)}'
     return f'https://wa.me/{phone_digits(site["whatsapp"])}?' + urlencode({"text": message})
 
 
@@ -415,9 +419,9 @@ def build_district(service, district):
     data = service_content[service['slug']]
     title = f'{district["name"]} {service["name"]}'
     trail = [("Ana sayfa", ""), (f'Eskişehir {service["name"]}', city_path), (district["name"], path)]
-    description = f'{district["name"]}, Eskişehir {service["name"].lower()} talebiniz için iş kapsamı, hazırlık ve teklif bilgileri. İlçe ve işinizi paylaşarak telefon veya WhatsApp ile ulaşın.'
+    description = f'{district["name"]}, Eskişehir {tr_lower(service["name"])} talebiniz için iş kapsamı, hazırlık ve teklif bilgileri. İlçe ve işinizi paylaşarak telefon veya WhatsApp ile ulaşın.'
     content = f'''<main id="icerik">{breadcrumb(trail)}
-<section class="page-hero"><div class="container"><div class="eyebrow">{esc(district['name'])} · Eskişehir</div><h1>{esc(title)}</h1><p class="lead">{esc(district['name'])} için {esc(service['name'].lower())} arıyorsanız, yapılacak işi ve bulunduğunuz mahalleyi paylaşarak teklif görüşmesini başlatabilirsiniz. İş kapsamını, hizmet uygunluğunu ve çalışma zamanını birlikte netleştirelim.</p><div class="actions"><a class="button primary" href="#teklif">{esc(district['name'])} için teklif iste</a></div></div></section>
+<section class="page-hero"><div class="container"><div class="eyebrow">{esc(district['name'])} · Eskişehir</div><h1>{esc(title)}</h1><p class="lead">{esc(district['name'])} için {esc(tr_lower(service['name']))} arıyorsanız, yapılacak işi ve bulunduğunuz mahalleyi paylaşarak teklif görüşmesini başlatabilirsiniz. İş kapsamını, hizmet uygunluğunu ve çalışma zamanını birlikte netleştirelim.</p><div class="actions"><a class="button primary" href="#teklif">{esc(district['name'])} için teklif iste</a></div></div></section>
 <section class="section"><div class="container service-layout"><article class="content-card"><h2>{esc(data['scope_title'])}</h2>{list_items(data['scope'])}<p>{esc(data['district_note'])}</p>
 <h2 class="content-heading">{esc(district['name'])} için görüşmeye hazırlık</h2>{list_items(data['preparation'])}<p>Mahalle, uygulama yapılacak kat ve alana erişim bilgilerini de paylaşın. Yerinde inceleme gerekip gerekmediği ve uygun çalışma planı bu bilgilerle değerlendirilir.</p>
 <h2 class="content-heading">Teklifin kapsamını birlikte netleştirelim</h2><p>İşçilik ve malzemenin yanında hazırlık, taşıma ve tamamlayıcı işlerin dahil olup olmadığını konuşun. Kesin fiyat ve süre, alanın durumu ve seçilecek uygulama belirlenmeden netleşmez.</p><a class="inline-link" href="{route_url(city_path)}">Eskişehir {esc(service['name'])}: ayrıntılı uygulama ve fiyat etkenleri →</a>
@@ -432,7 +436,7 @@ def build_faq():
     trail = [("Ana sayfa", ""), ("Sıkça Sorulan Sorular", "sss")]
     service_links = ''.join(f'<a href="{route_url(service_path(s))}">{esc(s["name"])} →</a>' for s in services)
     content = f'''<main id="icerik">{breadcrumb(trail)}<section class="page-hero"><div class="container"><div class="eyebrow">Eskişehir Yapı Dekorasyon</div><h1>Sıkça Sorulan Sorular</h1><p class="lead">{esc(service_names_sentence().capitalize())} işleri için teklif, malzeme ve uygulama öncesi hazırlık soruları.</p></div></section><section class="section"><div class="container faq-layout"><div class="faq-list">{faq_items(faqs)}</div><aside class="info-box"><h2>İşinizi konuşalım</h2><p>İşin türünü, bulunduğunuz ilçeyi ve yaklaşık alanı paylaşarak başlayabilirsiniz.</p><div class="actions">{contact_block(placement='faq', path='sss')}</div><a class="inline-link" href="/#teklif">Teklif formuna geç →</a><div class="mini-links">{service_links}</div></aside></div></section></main>'''
-    write_page('sss', page('SSS | ' + site['brand'], 'Eskişehir yapı dekorasyon, fayans, duvar, çatı, karasıva, alçı, boya ve tadilat işleri: teklif, malzeme, hazırlık ve uygulama süreci hakkında sık sorulan sorular.', content, 'sss', trail, faq_list=faqs))
+    write_page('sss', page('SSS | ' + site['brand'], 'Eskişehir yapı dekorasyon, fayans, duvar, kaba inşaat, çatı, karasıva, alçı, boya ve tadilat işleri: teklif, malzeme, hazırlık ve uygulama süreci hakkında sık sorulan sorular.', content, 'sss', trail, faq_list=faqs))
 
 
 def build_robots_and_sitemap():

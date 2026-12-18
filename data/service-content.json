@@ -11,9 +11,18 @@
     ],
     "detail": "Yeni fayansın eski kaplama üzerine uygulanıp uygulanamayacağı, mevcut yüzeyin sağlamlığı ve kot farkları görülmeden kesinleştirilemez. Islak alanlarda su yalıtımı, gider çevresi ve suyun akış yönü ayrıca değerlendirilir. Bu hazırlıkların kapsamını yalnızca döşeme işçiliğiyle karıştırmadan teklif içinde ayrı ayrı konuşmak faydalıdır.",
     "process": [
-      {"title": "Alanı ve mevcut yüzeyi tanıma", "text": "Yaklaşık metrekare, zemin veya duvar oluşu, eski kaplama ve mevcut sorunlar belirlenir. Genel ve yakın plan fotoğraflar ön değerlendirmeyi kolaylaştırır."},
-      {"title": "Malzeme ve hazırlık planı", "text": "Fayans ölçüsü, döşeme yönü, yüzey düzeltme ihtiyacı, yapıştırıcı ve derz seçimi işin kapsamına göre netleştirilir."},
-      {"title": "Uygulama ve son kontrol", "text": "Döşeme, kesim ve birleşim detayları planlanır. Derz ve temizlik işleri ile yüzeyin ne zaman kullanılabileceği teslim öncesinde konuşulur."}
+      {
+        "title": "Alanı ve mevcut yüzeyi tanıma",
+        "text": "Yaklaşık metrekare, zemin veya duvar oluşu, eski kaplama ve mevcut sorunlar belirlenir. Genel ve yakın plan fotoğraflar ön değerlendirmeyi kolaylaştırır."
+      },
+      {
+        "title": "Malzeme ve hazırlık planı",
+        "text": "Fayans ölçüsü, döşeme yönü, yüzey düzeltme ihtiyacı, yapıştırıcı ve derz seçimi işin kapsamına göre netleştirilir."
+      },
+      {
+        "title": "Uygulama ve son kontrol",
+        "text": "Döşeme, kesim ve birleşim detayları planlanır. Derz ve temizlik işleri ile yüzeyin ne zaman kullanılabileceği teslim öncesinde konuşulur."
+      }
     ],
     "pricing": [
       "Kaplanacak duvar ve zemin alanı ile fayansın ölçüsü",
@@ -30,9 +39,18 @@
     ],
     "district_note": "Fayans talebinizde zemin ve duvar ölçülerini ayrı belirtmeniz, gereken işçiliğin anlaşılmasını kolaylaştırır. Banyo veya balkon gibi alanlarda giderin ve köşelerin fotoğraflarını da görüşme sırasında paylaşabilirsiniz.",
     "faqs": [
-      {"question": "Fayans döşeme fiyatı sadece metrekareye göre mi belirlenir?", "answer": "Metrekare önemli bir ölçüdür; ancak söküm, yüzeyin durumu, fayans ölçüsü, kesimler ve ek uygulamalar toplam kapsamı değiştirir. Teklifte işçilik, malzeme ve hazırlık kalemlerini birlikte karşılaştırın."},
-      {"question": "Eski fayansın üzerine yeni fayans yapılabilir mi?", "answer": "Her yüzey buna uygun değildir. Eski kaplamanın sağlamlığı, yapışma durumu, nem ve oluşacak yükseklik farkı değerlendirilmelidir. Uygun yöntem alanın incelenmesinden sonra belirlenir."},
-      {"question": "Fayans döşendikten sonra alan ne zaman kullanılır?", "answer": "Kullanım zamanı uygulanan ürünlere, ortam koşullarına ve yapılan işe göre değişir. Yapıştırıcı, derz veya yalıtım ürünlerinin üretici talimatları dikkate alınarak teslim sırasında bilgi verilmelidir."}
+      {
+        "question": "Fayans döşeme fiyatı sadece metrekareye göre mi belirlenir?",
+        "answer": "Metrekare önemli bir ölçüdür; ancak söküm, yüzeyin durumu, fayans ölçüsü, kesimler ve ek uygulamalar toplam kapsamı değiştirir. Teklifte işçilik, malzeme ve hazırlık kalemlerini birlikte karşılaştırın."
+      },
+      {
+        "question": "Eski fayansın üzerine yeni fayans yapılabilir mi?",
+        "answer": "Her yüzey buna uygun değildir. Eski kaplamanın sağlamlığı, yapışma durumu, nem ve oluşacak yükseklik farkı değerlendirilmelidir. Uygun yöntem alanın incelenmesinden sonra belirlenir."
+      },
+      {
+        "question": "Fayans döşendikten sonra alan ne zaman kullanılır?",
+        "answer": "Kullanım zamanı uygulanan ürünlere, ortam koşullarına ve yapılan işe göre değişir. Yapıştırıcı, derz veya yalıtım ürünlerinin üretici talimatları dikkate alınarak teslim sırasında bilgi verilmelidir."
+      }
     ]
   },
   "duvar-ustasi": {
@@ -47,9 +65,18 @@
     ],
     "detail": "Bir duvarın taşıyıcı olup olmadığı yalnızca dış görünüşünden anlaşılamaz. Taşıyıcı sistemle ilgili değişiklikler, yıkım veya açıklık açılması düşünülüyorsa uygulama öncesinde yetkili teknik değerlendirme gerekir. Duvar örme veya yüzey onarımı teklifini bu değerlendirmeden ayrı ele almak, işin sınırlarını doğru belirlemeye yardımcı olur.",
     "process": [
-      {"title": "Ölçü ve kullanım amacını belirleme", "text": "Duvarın uzunluğu, yüksekliği, bulunacağı alan ve varsa açıklıklar konuşulur. Yeni yapım ile onarım kapsamı ayrılır."},
-      {"title": "Malzeme ve birleşim detayları", "text": "Malzeme seçimi, mevcut yapıyla bağlantılar ve tesisatın durumu değerlendirilir. Tamamlayıcı yüzey işlemleri teklifte netleştirilir."},
-      {"title": "İş sırası ve teslim kapsamı", "text": "Uygulama, malzeme taşıma, atıkların uzaklaştırılması ve sonraki sıva veya boya işlerinin sırası planlanır."}
+      {
+        "title": "Ölçü ve kullanım amacını belirleme",
+        "text": "Duvarın uzunluğu, yüksekliği, bulunacağı alan ve varsa açıklıklar konuşulur. Yeni yapım ile onarım kapsamı ayrılır."
+      },
+      {
+        "title": "Malzeme ve birleşim detayları",
+        "text": "Malzeme seçimi, mevcut yapıyla bağlantılar ve tesisatın durumu değerlendirilir. Tamamlayıcı yüzey işlemleri teklifte netleştirilir."
+      },
+      {
+        "title": "İş sırası ve teslim kapsamı",
+        "text": "Uygulama, malzeme taşıma, atıkların uzaklaştırılması ve sonraki sıva veya boya işlerinin sırası planlanır."
+      }
     ],
     "pricing": [
       "Duvarın uzunluğu, yüksekliği ve uygulama kalınlığı",
@@ -66,9 +93,80 @@
     ],
     "district_note": "Duvar işi için uzunluk ve yüksekliğe ek olarak kat bilgisini, malzemenin taşınacağı güzergahı ve varsa kapı açıklıklarını belirtin. Bu bilgiler keşif ve uygulama planını netleştirmeye yardımcı olur.",
     "faqs": [
-      {"question": "Duvar örme teklifine sıva ve boya dahil mi?", "answer": "Bu işler ayrı uygulama kalemleridir. Duvar örme, sıva, alçı ve boyanın hangilerinin dahil olduğunu teklif aşamasında açıkça belirtmek gerekir."},
-      {"question": "Duvar çatlağı doğrudan kapatılabilir mi?", "answer": "Önce çatlağın nedeni değerlendirilmelidir. Tekrarlayan veya yapısal bir soruna işaret eden çatlaklarda yalnızca yüzeyi kapatmak yeterli olmayabilir; gerekli teknik inceleme yapılmalıdır."},
-      {"question": "Duvar işi için hangi ölçüler gerekir?", "answer": "Yaklaşık uzunluk ve yükseklik, varsa kapı veya pencere açıklıkları ve uygulama yapılacak alanın fotoğrafları ön görüşme için yararlıdır. Kesin kapsam yerindeki koşullara göre netleşir."}
+      {
+        "question": "Duvar örme teklifine sıva ve boya dahil mi?",
+        "answer": "Bu işler ayrı uygulama kalemleridir. Duvar örme, sıva, alçı ve boyanın hangilerinin dahil olduğunu teklif aşamasında açıkça belirtmek gerekir."
+      },
+      {
+        "question": "Duvar çatlağı doğrudan kapatılabilir mi?",
+        "answer": "Önce çatlağın nedeni değerlendirilmelidir. Tekrarlayan veya yapısal bir soruna işaret eden çatlaklarda yalnızca yüzeyi kapatmak yeterli olmayabilir; gerekli teknik inceleme yapılmalıdır."
+      },
+      {
+        "question": "Duvar işi için hangi ölçüler gerekir?",
+        "answer": "Yaklaşık uzunluk ve yükseklik, varsa kapı veya pencere açıklıkları ve uygulama yapılacak alanın fotoğrafları ön görüşme için yararlıdır. Kesin kapsam yerindeki koşullara göre netleşir."
+      }
+    ]
+  },
+  "kaba-insaat": {
+    "intro": "Kaba inşaat; kalıp, demir donatı ve duvar örme gibi yapının iskeletini ve bölmelerini oluşturan işleri kapsar. Eskişehir kaba inşaat talebinizde projenizi, yapının kat ve alan bilgilerini ve hangi iş kalemlerini istediğinizi paylaşarak başlayabilirsiniz. Kalıp ve donatı işçiliği ile tuğla veya ytong duvar örme kapsamını ayrı ayrı netleştirmek, metrajlı teklifin doğru hazırlanmasını sağlar.",
+    "description": "Eskişehir kaba inşaat: kalıp ve demir donatı işçiliği, tuğla ve ytong (gazbeton) duvar örme. Proje ve metraj bilgisiyle yerinde keşif ve teklif isteyin.",
+    "scope_title": "Kaba inşaatta hangi işler değerlendirilir?",
+    "scope": [
+      "Projeye göre kalıp kurulumu, terazi ve şakül ayarı ile kalıp sökümü",
+      "Demir donatının projedeki detaylara göre hazırlanması ve bağlanması",
+      "Ytong (gazbeton) ile iç ve dış duvar örme",
+      "Tuğla ile iç bölme ve dış duvar örme",
+      "Lento, derz ve kapı–pencere açıklıkları gibi birleşim detaylarının tamamlanması",
+      "Kaba işi takip edecek sıva, alçı ve fayans işlerinin sıralamasının planlanması"
+    ],
+    "detail": "Kalıp ve demir donatı, yapının taşıyıcı sistemini oluşturur; bu işler onaylı statik projeye ve yapının sorumlu teknik ekibinin (şantiye şefi, yapı denetim) kontrolüne göre yürütülür. Beton dökümü öncesindeki kontroller bu ekiple birlikte tamamlanır. Duvar örmede ytong, hafifliği ve ısı yalıtımıyla; tuğla ise klasik ve dayanıklı yapısıyla tercih edilir. Eskişehir’in soğuk kışları düşünüldüğünde malzeme seçimini ısı yalıtımı beklentinizle birlikte konuşmak yararlıdır.",
+    "process": [
+      {
+        "title": "Proje, metraj ve kapsamı belirleme",
+        "text": "Mimari ve statik proje, kat sayısı ve yaklaşık alan üzerinden hangi iş kalemlerinin (kalıp, donatı, duvar) istendiği konuşulur; yerinde keşif planlanır."
+      },
+      {
+        "title": "Malzeme ve şantiye koşulları",
+        "text": "Malzemenin kim tarafından temin edileceği, şantiyeye sevk, depolama ve kat içi taşıma koşulları ile duvar malzemesi (tuğla veya ytong) netleştirilir."
+      },
+      {
+        "title": "İş programı ve sonraki işlerle uyum",
+        "text": "Kalıp, donatı ve duvar işlerinin sırası şantiye programına göre planlanır; sıva ve diğer ince işlere geçiş için teslim seviyesi belirlenir."
+      }
+    ],
+    "pricing": [
+      "Yapının toplam alanı, kat sayısı ve proje detayları",
+      "İstenen iş kalemleri: kalıp, demir donatı, duvar örme",
+      "Duvar malzemesi (tuğla veya ytong) ve duvar kalınlığı",
+      "Malzeme temininin kimde olduğu ve fire payı",
+      "Şantiyeye ulaşım, taşıma ve iskele ihtiyacı",
+      "Mevsim ve hava koşullarının çalışma planına etkisi"
+    ],
+    "preparation": [
+      "Varsa mimari ve statik projeyi veya yaklaşık alan ve kat bilgisini paylaşın.",
+      "Kalıp, demir donatı ve duvar örme işlerinden hangilerini istediğinizi belirtin.",
+      "Duvar için tuğla mı ytong mu düşündüğünüzü söyleyin.",
+      "Arsanın veya yapının mevcut durumunu gösteren fotoğrafları hazırlayın.",
+      "Malzemeyi kendinizin temin edip etmeyeceğinizi belirtin."
+    ],
+    "district_note": "Kaba inşaat işi için arsanın veya yapının konumunu, şantiyeye araç ulaşımını ve malzemenin indirileceği alanı belirtin. İlçelerde malzeme sevki ve hava koşulları çalışma planını etkiler; uygunluk ve takvim görüşmede teyit edilir.",
+    "faqs": [
+      {
+        "question": "Kaba inşaat teklifine hangi işler dahildir?",
+        "answer": "Kalıp, demir donatı ve duvar örme ayrı iş kalemleridir. Hangilerinin istendiği, malzemenin kimde olduğu ve teslim seviyesi teklif aşamasında açıkça yazılmalıdır. Sıva, alçı ve fayans gibi ince işler ayrıca konuşulur."
+      },
+      {
+        "question": "Duvarda ytong mu tuğla mı tercih edilmeli?",
+        "answer": "Ytong (gazbeton) hafiftir, ısı yalıtımı yüksektir ve düzgün yüzeyi sıva aşamasını kolaylaştırır. Tuğla klasik ve dayanıklı bir seçenektir. Seçim; duvarın iç veya dış duvar oluşuna, yalıtım beklentisine ve bütçeye göre birlikte değerlendirilir."
+      },
+      {
+        "question": "Kalıp ve demir işleri neye göre yapılır?",
+        "answer": "Onaylı statik projeye göre yapılır. Taşıyıcı sistemle ilgili kontroller, beton dökümü öncesinde yapının sorumlu teknik ekibiyle birlikte tamamlanır."
+      },
+      {
+        "question": "Fiyat nasıl belirlenir?",
+        "answer": "Proje metrajı, istenen iş kalemleri, duvar malzemesi ve şantiye koşulları fiyatı belirler. Yerinde keşif sonrasında metraja dayalı teklif hazırlanır."
+      }
     ]
   },
   "cati-ustasi": {
@@ -83,9 +181,18 @@
     ],
     "detail": "İç mekanda görülen su izi, çatıda suyun girdiği noktayla aynı yerde olmayabilir. Kaplama, bağlantılar ve tahliye sistemi birlikte değerlendirilmelidir. Fotoğraf göndermek için çatıya çıkmanız gerekmez; güvenli bir noktadan çekilmiş görüntüler ve içerideki belirtiler ilk görüşme için yeterli bir başlangıç sağlar.",
     "process": [
-      {"title": "Sorunun tarif edilmesi", "text": "Su almanın hangi koşullarda görüldüğü, etkilenen alan ve çatı tipi hakkında mevcut bilgiler alınır. Yağmurla ilişkili veya sürekli sorunlar ayrı değerlendirilir."},
-      {"title": "Erişim ve uygulama kapsamı", "text": "Çalışma yüksekliği, erişim imkanı, güvenli çalışma koşulları ve kullanılacak malzemeler belirlenir. Gerekli yerinde inceleme planlanır."},
-      {"title": "Onarım planı ve kontrol", "text": "Hava koşulları ve malzeme gereksinimleri dikkate alınarak iş sırası konuşulur. Tamamlanan uygulamanın ve tahliye detaylarının kontrolü planın parçasıdır."}
+      {
+        "title": "Sorunun tarif edilmesi",
+        "text": "Su almanın hangi koşullarda görüldüğü, etkilenen alan ve çatı tipi hakkında mevcut bilgiler alınır. Yağmurla ilişkili veya sürekli sorunlar ayrı değerlendirilir."
+      },
+      {
+        "title": "Erişim ve uygulama kapsamı",
+        "text": "Çalışma yüksekliği, erişim imkanı, güvenli çalışma koşulları ve kullanılacak malzemeler belirlenir. Gerekli yerinde inceleme planlanır."
+      },
+      {
+        "title": "Onarım planı ve kontrol",
+        "text": "Hava koşulları ve malzeme gereksinimleri dikkate alınarak iş sırası konuşulur. Tamamlanan uygulamanın ve tahliye detaylarının kontrolü planın parçasıdır."
+      }
     ],
     "pricing": [
       "Çatının türü, yaklaşık alanı ve hasarın kapsamı",
@@ -102,9 +209,18 @@
     ],
     "district_note": "Çatı talebinde binanın kat sayısı, sorunun yağışla ilişkisi ve güvenli erişim bilgisi önemlidir. İlçe ve mahalle bilgisini de paylaşarak yerinde inceleme ve çalışma planının uygunluğunu görüşebilirsiniz.",
     "faqs": [
-      {"question": "Çatı su alıyorsa yalnızca görünen bölgeyi onarmak yeterli mi?", "answer": "Her zaman yeterli olmayabilir. Suyun giriş noktası ve ilerlediği yol, içeride görülen izden farklı olabilir. Kaplama, birleşimler ve tahliye elemanları birlikte değerlendirilmelidir."},
-      {"question": "Çatı onarımı yağmurlu havada yapılabilir mi?", "answer": "Uygulamanın güvenliği ve malzemenin çalışma koşulları belirleyicidir. İşin türüne ve hava durumuna göre uygun zaman planlanır; kesin takvim değerlendirme sonrasında netleşir."},
-      {"question": "Teklif için çatıya çıkıp fotoğraf çekmeli miyim?", "answer": "Hayır. Güvenli bir noktadan çekilmiş görüntüleri ve içerideki belirtileri paylaşabilirsiniz. Çatıya erişim ve yerinde inceleme çalışma koşullarına göre ayrıca planlanmalıdır."}
+      {
+        "question": "Çatı su alıyorsa yalnızca görünen bölgeyi onarmak yeterli mi?",
+        "answer": "Her zaman yeterli olmayabilir. Suyun giriş noktası ve ilerlediği yol, içeride görülen izden farklı olabilir. Kaplama, birleşimler ve tahliye elemanları birlikte değerlendirilmelidir."
+      },
+      {
+        "question": "Çatı onarımı yağmurlu havada yapılabilir mi?",
+        "answer": "Uygulamanın güvenliği ve malzemenin çalışma koşulları belirleyicidir. İşin türüne ve hava durumuna göre uygun zaman planlanır; kesin takvim değerlendirme sonrasında netleşir."
+      },
+      {
+        "question": "Teklif için çatıya çıkıp fotoğraf çekmeli miyim?",
+        "answer": "Hayır. Güvenli bir noktadan çekilmiş görüntüleri ve içerideki belirtileri paylaşabilirsiniz. Çatıya erişim ve yerinde inceleme çalışma koşullarına göre ayrıca planlanmalıdır."
+      }
     ]
   },
   "alci-ustasi": {
@@ -119,9 +235,18 @@
     ],
     "detail": "Nem, kabarma veya yüzeyden ayrılma gibi belirtilerin nedenini anlamadan üstüne yeni kat uygulamak kalıcı bir çözüm sağlamayabilir. Mevcut yüzeyin sağlamlığı ve kullanım koşulları önce değerlendirilir. Özellikle ıslak hacimler ve farklı malzemelerin birleştiği noktalarda uygun sistem seçimi işin kapsamına göre yapılmalıdır.",
     "process": [
-      {"title": "Yüzeyin incelenmesi", "text": "Mevcut sıva, boya ve hasarlı bölgeler değerlendirilir. İşin tam yüzey uygulaması mı yoksa bölgesel düzeltme mi olduğu belirlenir."},
-      {"title": "Uygulama detaylarının netleştirilmesi", "text": "Malzeme, köşe ve birleşim detayları ile varsa alçıpan konstrüksiyon ihtiyacı görüşülür. Boya öncesi teslim seviyesi açıklanır."},
-      {"title": "Hazırlık ve sonraki işlerin planı", "text": "Uygulama, kuruma ve yüzey kontrolü adımları birlikte planlanır. Boya gibi sonraki işler için gerekli hazırlıklar kapsam içinde ayrıca belirtilir."}
+      {
+        "title": "Yüzeyin incelenmesi",
+        "text": "Mevcut sıva, boya ve hasarlı bölgeler değerlendirilir. İşin tam yüzey uygulaması mı yoksa bölgesel düzeltme mi olduğu belirlenir."
+      },
+      {
+        "title": "Uygulama detaylarının netleştirilmesi",
+        "text": "Malzeme, köşe ve birleşim detayları ile varsa alçıpan konstrüksiyon ihtiyacı görüşülür. Boya öncesi teslim seviyesi açıklanır."
+      },
+      {
+        "title": "Hazırlık ve sonraki işlerin planı",
+        "text": "Uygulama, kuruma ve yüzey kontrolü adımları birlikte planlanır. Boya gibi sonraki işler için gerekli hazırlıklar kapsam içinde ayrıca belirtilir."
+      }
     ],
     "pricing": [
       "Duvar ve tavanların yaklaşık uygulama alanı",
@@ -138,9 +263,18 @@
     ],
     "district_note": "Alçı işi için duvar ve tavan alanlarını ayrı tarif edebilirsiniz. Mevcut kabarma, çatlak veya nem belirtilerini gösteren fotoğraflar, yüzey hazırlığının kapsamını konuşmayı kolaylaştırır.",
     "faqs": [
-      {"question": "Alçı sıva ile alçıpan aynı uygulama mı?", "answer": "Hayır. Alçı sıva mevcut yüzeyde uygulanan bir kaplama ve düzeltme işlemidir. Alçıpan ise levha ve taşıyıcı sistemle oluşturulan farklı bir uygulamadır; ihtiyaç ve alanın koşulları belirleyicidir."},
-      {"question": "Alçı uygulamasından hemen sonra boya yapılır mı?", "answer": "Yüzeyin uygun kuruluğa ulaşması ve gerekli hazırlıkların tamamlanması gerekir. Zamanlama uygulama kalınlığı, ürün ve ortam koşullarına göre değişir."},
-      {"question": "Küçük bir çatlak veya hasar için de görüşebilir miyim?", "answer": "Hasarın fotoğrafını, yaklaşık boyutunu ve bulunduğunuz ilçeyi paylaşabilirsiniz. Onarım yöntemi ve işin planlamaya uygunluğu mevcut durum değerlendirildikten sonra netleştirilir."}
+      {
+        "question": "Alçı sıva ile alçıpan aynı uygulama mı?",
+        "answer": "Hayır. Alçı sıva mevcut yüzeyde uygulanan bir kaplama ve düzeltme işlemidir. Alçıpan ise levha ve taşıyıcı sistemle oluşturulan farklı bir uygulamadır; ihtiyaç ve alanın koşulları belirleyicidir."
+      },
+      {
+        "question": "Alçı uygulamasından hemen sonra boya yapılır mı?",
+        "answer": "Yüzeyin uygun kuruluğa ulaşması ve gerekli hazırlıkların tamamlanması gerekir. Zamanlama uygulama kalınlığı, ürün ve ortam koşullarına göre değişir."
+      },
+      {
+        "question": "Küçük bir çatlak veya hasar için de görüşebilir miyim?",
+        "answer": "Hasarın fotoğrafını, yaklaşık boyutunu ve bulunduğunuz ilçeyi paylaşabilirsiniz. Onarım yöntemi ve işin planlamaya uygunluğu mevcut durum değerlendirildikten sonra netleştirilir."
+      }
     ]
   },
   "karasiva-ustasi": {
@@ -155,9 +289,18 @@
     ],
     "detail": "Karasıvanın kalınlığı ve uygulanacak harç, duvarın malzemesine, yüzey bozukluğuna ve alanın iç ya da dış mekân olmasına göre değişir. Gevşek parçalar, yoğun nem, su sızıntısı veya farklı malzemelerin birleştiği noktalar uygulama öncesinde ayrıca değerlendirilmelidir. Sonraki alçı, boya veya kaplama işinin beklentisini baştan paylaşmak, yüzey hazırlığı ve teslim seviyesinin doğru belirlenmesini sağlar.",
     "process": [
-      {"title": "Yüzey ve ölçülerin değerlendirilmesi", "text": "Duvarların yaklaşık alanı, yüzey malzemesi, mevcut bozukluklar ve iç veya dış mekân koşulları belirlenir. Fotoğraflar ilk değerlendirmeyi kolaylaştırır."},
-      {"title": "Harç ve uygulama planı", "text": "Yüzey hazırlığı, gerekli sıva kalınlığı, köşe ve birleşim detayları ile malzeme ve taşıma sorumluluğu işin kapsamına göre netleştirilir."},
-      {"title": "Uygulama, kür ve teslim", "text": "Karışım, yüzeye uygulama ve mastarlama adımları planlanır. Hava koşulları, yüzeyin korunması ve sonraki kaplamaya geçiş zamanı teslim öncesinde konuşulur."}
+      {
+        "title": "Yüzey ve ölçülerin değerlendirilmesi",
+        "text": "Duvarların yaklaşık alanı, yüzey malzemesi, mevcut bozukluklar ve iç veya dış mekân koşulları belirlenir. Fotoğraflar ilk değerlendirmeyi kolaylaştırır."
+      },
+      {
+        "title": "Harç ve uygulama planı",
+        "text": "Yüzey hazırlığı, gerekli sıva kalınlığı, köşe ve birleşim detayları ile malzeme ve taşıma sorumluluğu işin kapsamına göre netleştirilir."
+      },
+      {
+        "title": "Uygulama, kür ve teslim",
+        "text": "Karışım, yüzeye uygulama ve mastarlama adımları planlanır. Hava koşulları, yüzeyin korunması ve sonraki kaplamaya geçiş zamanı teslim öncesinde konuşulur."
+      }
     ],
     "pricing": [
       "Sıva yapılacak toplam duvar alanı ve uygulama yüksekliği",
@@ -174,9 +317,18 @@
     ],
     "district_note": "Karasıva talebinizde yaklaşık metrekareyi, yüzey türünü, uygulama yüksekliğini ve işin iç veya dış mekânda olduğunu belirtin. İlçe ve mahalle bilgisiyle birlikte malzeme taşıma ve alana erişim koşullarını paylaşmanız keşif ve teklif planını kolaylaştırır.",
     "faqs": [
-      {"question": "Karasıva ile alçı sıva aynı şey mi?", "answer": "Hayır. Karasıva genellikle çimento ve kum esaslı kaba sıva uygulamasıdır; duvarda dayanıklı bir alt yüzey oluşturur. Alçı sıva farklı bir malzeme ve uygulamadır. Hangi katmanların gerekli olduğu yüzeyin durumuna ve istenen sonuca göre belirlenir."},
-      {"question": "Karasıva fiyatı nasıl hesaplanır?", "answer": "Metrekare önemli olmakla birlikte yüzeyin bozukluğu, sıva kalınlığı, uygulama yüksekliği, köşe ve açıklık detayları, malzeme temini, taşıma ve iskele ihtiyacı toplam kapsamı etkiler. Teklifte bu kalemlerin dahil olup olmadığını netleştirin."},
-      {"question": "Karasıvadan sonra ne zaman alçı veya boya yapılır?", "answer": "Sonraki uygulamaya geçiş süresi sıva kalınlığına, kullanılan malzemeye, hava ve ortam koşullarına göre değişir. Yüzey yeterli kuruluğa ve sağlamlığa ulaşmadan kaplama yapılmamalı; ürün ve uygulama koşulları yerinde değerlendirilmelidir."}
+      {
+        "question": "Karasıva ile alçı sıva aynı şey mi?",
+        "answer": "Hayır. Karasıva genellikle çimento ve kum esaslı kaba sıva uygulamasıdır; duvarda dayanıklı bir alt yüzey oluşturur. Alçı sıva farklı bir malzeme ve uygulamadır. Hangi katmanların gerekli olduğu yüzeyin durumuna ve istenen sonuca göre belirlenir."
+      },
+      {
+        "question": "Karasıva fiyatı nasıl hesaplanır?",
+        "answer": "Metrekare önemli olmakla birlikte yüzeyin bozukluğu, sıva kalınlığı, uygulama yüksekliği, köşe ve açıklık detayları, malzeme temini, taşıma ve iskele ihtiyacı toplam kapsamı etkiler. Teklifte bu kalemlerin dahil olup olmadığını netleştirin."
+      },
+      {
+        "question": "Karasıvadan sonra ne zaman alçı veya boya yapılır?",
+        "answer": "Sonraki uygulamaya geçiş süresi sıva kalınlığına, kullanılan malzemeye, hava ve ortam koşullarına göre değişir. Yüzey yeterli kuruluğa ve sağlamlığa ulaşmadan kaplama yapılmamalı; ürün ve uygulama koşulları yerinde değerlendirilmelidir."
+      }
     ]
   },
   "boya-badana-ustasi": {
@@ -191,9 +343,18 @@
     ],
     "detail": "Kabarma, rutubet veya dökülme görülen yüzeylerde yalnızca üzerini boyamak sorunun tekrarını önlemeyebilir. Önce yüzeyin durumu ve gerekli hazırlık konuşulmalıdır. Boya türü ve uygulama katları da mevcut renk, yüzey ve ürün özelliklerine göre belirlenir; aynı metrekaredeki iki alanın iş kapsamı farklı olabilir.",
     "process": [
-      {"title": "Alan ve boya ihtiyacını tanımlama", "text": "Oda sayısı, duvar ve tavanların durumu, mekanın eşyalı olup olmadığı ve renk değişikliği talebi değerlendirilir."},
-      {"title": "Koruma ve yüzey hazırlığı", "text": "Eşya ve zemin koruması, gerekli tamir, zımpara ve astar işlemleri planlanır. Malzeme temininin kime ait olacağı netleştirilir."},
-      {"title": "Boyama ve teslim", "text": "Ürünün gerektirdiği kuruma aralıkları gözetilerek uygulama planlanır. Kenar detayları, temizlik ve teslim kapsamı birlikte kontrol edilir."}
+      {
+        "title": "Alan ve boya ihtiyacını tanımlama",
+        "text": "Oda sayısı, duvar ve tavanların durumu, mekanın eşyalı olup olmadığı ve renk değişikliği talebi değerlendirilir."
+      },
+      {
+        "title": "Koruma ve yüzey hazırlığı",
+        "text": "Eşya ve zemin koruması, gerekli tamir, zımpara ve astar işlemleri planlanır. Malzeme temininin kime ait olacağı netleştirilir."
+      },
+      {
+        "title": "Boyama ve teslim",
+        "text": "Ürünün gerektirdiği kuruma aralıkları gözetilerek uygulama planlanır. Kenar detayları, temizlik ve teslim kapsamı birlikte kontrol edilir."
+      }
     ],
     "pricing": [
       "Boyanacak duvar ve tavan alanı ile oda sayısı",
@@ -210,9 +371,18 @@
     ],
     "district_note": "Boya badana talebinde oda sayısı, mekanın eşyalı olup olmadığı ve tavanların da boyanıp boyanmayacağı önemlidir. İlçe ve mahalle bilgisini ekleyerek işin kapsamını ve uygun çalışma zamanını görüşebilirsiniz.",
     "faqs": [
-      {"question": "Boya badana fiyatına boya malzemesi dahil mi?", "answer": "Malzemeli ve yalnızca işçilik içeren teklifler farklıdır. Boya, astar ve diğer sarf malzemelerinin kime ait olduğu ile ürün tercihleri teklif sırasında açıkça belirlenmelidir."},
-      {"question": "Eşyalı evde boya yapılırken neler planlanmalı?", "answer": "Eşyaların taşınması veya toplanması, zemin ve eşya koruması, oda sırası ve kullanım düzeni önceden konuşulmalıdır. Bu hazırlıkların kim tarafından yapılacağı teklifte netleştirilir."},
-      {"question": "Boya badana kaç gün sürer?", "answer": "Süre; alan, hazırlık ve tamir ihtiyacı, eşya durumu, ürünlerin kuruma aralıkları ve uygulama kapsamına göre değişir. Takvim, işin ayrıntıları değerlendirildikten sonra belirlenir."}
+      {
+        "question": "Boya badana fiyatına boya malzemesi dahil mi?",
+        "answer": "Malzemeli ve yalnızca işçilik içeren teklifler farklıdır. Boya, astar ve diğer sarf malzemelerinin kime ait olduğu ile ürün tercihleri teklif sırasında açıkça belirlenmelidir."
+      },
+      {
+        "question": "Eşyalı evde boya yapılırken neler planlanmalı?",
+        "answer": "Eşyaların taşınması veya toplanması, zemin ve eşya koruması, oda sırası ve kullanım düzeni önceden konuşulmalıdır. Bu hazırlıkların kim tarafından yapılacağı teklifte netleştirilir."
+      },
+      {
+        "question": "Boya badana kaç gün sürer?",
+        "answer": "Süre; alan, hazırlık ve tamir ihtiyacı, eşya durumu, ürünlerin kuruma aralıkları ve uygulama kapsamına göre değişir. Takvim, işin ayrıntıları değerlendirildikten sonra belirlenir."
+      }
     ]
   },
   "tadilat-dekorasyon": {
@@ -227,9 +397,18 @@
     ],
     "detail": "Komple tadilatta işlerin sırası sonucu doğrudan etkiler: söküm ve kaba işler tamamlanmadan ince işlere, yüzeyler kurumadan boyaya geçilmemelidir. Elektrik, sıhhi tesisat, doğrama veya mobilya gibi kalemlerin teklif kapsamında olup olmadığı ayrıca konuşulmalıdır. Taşıyıcı elemanlara müdahale, cephe değişikliği veya ruhsat gerektirebilecek işler uygulamadan önce ilgili uzman ve kurumlarla değerlendirilmelidir.",
     "process": [
-      {"title": "İhtiyacın ve alanın değerlendirilmesi", "text": "Yenilenecek alanlar, mevcut durum, beklenti ve öncelikler konuşulur. Fotoğraflar ve yaklaşık ölçüler ilk değerlendirmeyi kolaylaştırır; kapsamlı işlerde yerinde inceleme planlanır."},
-      {"title": "Kapsam, iş sırası ve malzeme planı", "text": "Hangi iş kalemlerinin dahil olduğu, işlerin sırası, malzeme seçimi ve temin sorumluluğu netleştirilir. Kapsam dışında kalan kalemler açıkça belirtilir."},
-      {"title": "Uygulama ve teslim", "text": "İşler planlanan sırayla yürütülür. Uygulama sırasında ortaya çıkan ek ihtiyaçlar yapılmadan önce görüşülür; teslimde alan birlikte kontrol edilir."}
+      {
+        "title": "İhtiyacın ve alanın değerlendirilmesi",
+        "text": "Yenilenecek alanlar, mevcut durum, beklenti ve öncelikler konuşulur. Fotoğraflar ve yaklaşık ölçüler ilk değerlendirmeyi kolaylaştırır; kapsamlı işlerde yerinde inceleme planlanır."
+      },
+      {
+        "title": "Kapsam, iş sırası ve malzeme planı",
+        "text": "Hangi iş kalemlerinin dahil olduğu, işlerin sırası, malzeme seçimi ve temin sorumluluğu netleştirilir. Kapsam dışında kalan kalemler açıkça belirtilir."
+      },
+      {
+        "title": "Uygulama ve teslim",
+        "text": "İşler planlanan sırayla yürütülür. Uygulama sırasında ortaya çıkan ek ihtiyaçlar yapılmadan önce görüşülür; teslimde alan birlikte kontrol edilir."
+      }
     ],
     "pricing": [
       "Yenilenecek alanın büyüklüğü ve dahil edilecek iş kalemlerinin sayısı",
@@ -246,9 +425,18 @@
     ],
     "district_note": "Tadilat ve dekorasyon talebinizde yenilenecek alanları, yapının türünü, bulunduğu katı ve dahil olmasını istediğiniz iş kalemlerini belirtin. İlçe ve mahalle bilgisiyle birlikte taşıma, moloz ve çalışma saati koşullarını paylaşmanız keşif ve teklif planını kolaylaştırır.",
     "faqs": [
-      {"question": "Anahtar teslim tadilat neleri kapsar?", "answer": "Kapsam her işte ayrı belirlenir. Söküm, duvar, sıva, alçı, fayans ve boya gibi kalemler birlikte planlanabilir; elektrik, tesisat, doğrama veya mobilya gibi işlerin dahil olup olmadığı teklifte açıkça yazılmalıdır."},
-      {"question": "Tadilat ne kadar sürer?", "answer": "Süre; alanın büyüklüğüne, iş kalemlerinin sayısına, kuruma sürelerine ve malzeme teminine göre değişir. İş sırası ve tahmini takvim, kapsam netleştikten sonra görüşülür."},
-      {"question": "Tadilat sırasında evde yaşamaya devam edebilir miyim?", "answer": "İşin kapsamına bağlıdır. Tek oda veya sınırlı alan yenilemelerinde çoğu zaman mümkündür; söküm, banyo ve mutfak yenileme gibi toz ve su kesintisi gerektiren işlerde alanın kullanımı kısıtlanabilir. Bu durum planlama aşamasında konuşulur."}
+      {
+        "question": "Anahtar teslim tadilat neleri kapsar?",
+        "answer": "Kapsam her işte ayrı belirlenir. Söküm, duvar, sıva, alçı, fayans ve boya gibi kalemler birlikte planlanabilir; elektrik, tesisat, doğrama veya mobilya gibi işlerin dahil olup olmadığı teklifte açıkça yazılmalıdır."
+      },
+      {
+        "question": "Tadilat ne kadar sürer?",
+        "answer": "Süre; alanın büyüklüğüne, iş kalemlerinin sayısına, kuruma sürelerine ve malzeme teminine göre değişir. İş sırası ve tahmini takvim, kapsam netleştikten sonra görüşülür."
+      },
+      {
+        "question": "Tadilat sırasında evde yaşamaya devam edebilir miyim?",
+        "answer": "İşin kapsamına bağlıdır. Tek oda veya sınırlı alan yenilemelerinde çoğu zaman mümkündür; söküm, banyo ve mutfak yenileme gibi toz ve su kesintisi gerektiren işlerde alanın kullanımı kısıtlanabilir. Bu durum planlama aşamasında konuşulur."
+      }
     ]
   }
 }

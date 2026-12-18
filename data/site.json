@@ -4,9 +4,9 @@
   "custom_domain": "www.yapidekorasyon.online",
   "region": "Eskişehir",
   "indexable": true,
-  "content_updated": "2026-12-04",
+  "content_updated": "2026-12-18",
   "tagline": "Sağlam işçilik, temiz teslim.",
-  "description": "Eskişehir Odunpazarı, Tepebaşı ve tüm ilçelerde fayans, duvar, çatı, karasıva, alçı, boya badana ile tadilat ve dekorasyon işleri. İşinizi anlatın, teklif isteyin.",
+  "description": "Eskişehir Odunpazarı, Tepebaşı ve tüm ilçelerde fayans, duvar, kaba inşaat, çatı, karasıva, alçı, boya badana ile tadilat ve dekorasyon işleri. İşinizi anlatın, teklif isteyin.",
   "phone": "05433719972",
   "whatsapp": "05433719972",
   "email": "",
@@ -44,6 +44,21 @@
         "duvar onarımı"
       ],
       "label": "Duvar"
+    },
+    {
+      "slug": "kaba-insaat",
+      "name": "Kaba İnşaat",
+      "label": "Kaba İnşaat",
+      "short": "Kalıp, demir donatı ve tuğla–ytong duvar örme dahil kaba inşaat işçiliği.",
+      "aliases": [
+        "kaba inşaat ustası",
+        "kalıpçı",
+        "kalıp ustası",
+        "demir donatı işçiliği",
+        "ytong duvar örme",
+        "tuğla duvar örme",
+        "gazbeton duvar ustası"
+      ]
     },
     {
       "slug": "cati-ustasi",
