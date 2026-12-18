@@ -503,3 +503,12 @@ button { cursor: pointer; }
 @media (max-width: 420px) {
   .cards { grid-template-columns: 1fr; }
 }
+
+/* Rehber yazıları */
+.article-body > p { line-height: 1.8; }
+.article-meta { font-size: .86rem; margin: 0 0 18px; }
+.article-list { padding-left: 22px; margin: 0 0 24px; color: var(--ink-soft); }
+.article-list li { margin-top: 12px; line-height: 1.7; padding-left: 4px; }
+.article-list li::marker { color: var(--orange-dark); font-weight: 800; }
+.article-list strong { color: var(--ink); }
+.article-body > .actions { margin-top: 28px; }

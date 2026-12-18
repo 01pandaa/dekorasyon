@@ -23,6 +23,7 @@ dist/ derleme çıktısıdır; kaynak kontrolüne eklenmez.
 - data/service-content.json: her hizmetin kapsamı, süreç, fiyat etkenleri, hazırlık bilgisi ve özel soruları.
 - data/locations.json: mevcut 14 ilçe. İlçe sayfasının bulunması, her mahallede koşulsuz hizmet garantisi anlamına gelmez; uygunluk görüşmede teyit edilir.
 - data/faq.json: ana sayfa ve SSS yanıtları.
+- data/articles.json: rehber yazıları (başlık, açıklama, yayın tarihi, ilgili hizmetler ve içerik blokları).
 - data/projects.json: yalnızca işletmenin yayın için onayladığı gerçek projeler.
 - scripts/build.py: sayfa, yapılandırılmış veri, sitemap ve varlık üretimi.
 - scripts/check_site.py: bağlantılar, sayfa içi hedefler, form etiketleri, metadata ve iletişim hedefleri.
@@ -57,6 +58,12 @@ Telefon: 0543 371 99 72. Telefon bağlantılarında +905433719972, WhatsApp bağ
 - Tüm sayfalara og:image, Twitter Card ve theme-color etiketleri eklendi (assets/og-image.png).
 - Ana sayfaya Odunpazarı, Tepebaşı ve diğer ilçeler için yerel not blokları, SSS'ye iki yeni soru eklendi.
 - Hizmet etiketleri (footer, giriş kartı) artık data/site.json içindeki label alanından üretilir.
+
+## 18 Aralık 2026 düzenlemesi
+
+- Rehber yazıları eklendi: data/articles.json içindeki her kayıt kendi sayfasını üretir (107 → 108 sayfa). İlk yazı: /eskisehir-kaba-insaat-kalip-duvar-orme/.
+- Yazılar ana sayfada #rehber bölümünde, menüde ve related_services içinde geçen hizmet sayfalarının yan kutusunda bağlanır; Article yapılandırılmış verisi ve sitemap kaydı (yazının kendi tarihiyle) üretilir.
+- Yeni yazı için data/articles.json içine slug, title, short_title, description, summary, published, related_services ve blocks (p, h2, ul, ol) alanlarıyla kayıt ekleyin.
 
 ## Ölçüm ve eksik işletme bilgileri
 

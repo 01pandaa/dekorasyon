@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "eskisehir-kaba-insaat-kalip-duvar-orme",
+    "title": "Eskişehir Kaba İnşaat, Kalıp ve Duvar Örme Süreçlerinde Profesyonel Uygulama",
+    "short_title": "Kaba İnşaat, Kalıp ve Duvar Örme",
+    "description": "Eskişehir’de kaba inşaat, kalıp ve demir donatı işçiliği ile tuğla ve ytong duvar örme: iklime uygun malzeme, planlı iş takibi ve yerinde keşifle net metrajlı teklif.",
+    "summary": "Kalıp, demir donatı ve tuğla–ytong duvar örme işlerinde doğru uygulama, iklime uygun malzeme seçimi ve planlı iş takibi.",
+    "published": "2026-12-18",
+    "related_services": ["duvar-ustasi", "karasiva-ustasi", "alci-ustasi", "fayans-ustasi"],
+    "blocks": [
+      {"type": "p", "text": "Bir yapının uzun ömürlü, güvenli ve yalıtım açısından verimli olması, kaba inşaat aşamasında atılan doğru adımlara bağlıdır. Eskişehir’in sert karasal iklimi ve kış aylarındaki ısı kaybı riski düşünüldüğünde; kalıp, demir donatı ve duvar örme işlerinin tek elden, planlı ve malzeme bilgisine sahip ekiplerce yürütülmesi büyük fark yaratır. Yapı Dekorasyon olarak Eskişehir genelinde kaba inşaat ve duvar işçiliğinde dayanıklılık, hız ve temiz uygulama odaklı çözümler sunuyoruz."},
+      {"type": "h2", "text": "Kalıp ve Demir Donatı İşçiliğinde Doğru Uygulama"},
+      {"type": "p", "text": "Kaba inşaat yalnızca duvarların yükselmesinden ibaret değildir. Taşıyıcı sistemin projeye birebir uyumlu olması için kalıp montajı, terazisi ve demir donatı bağlantıları milimetrik hassasiyetle yapılmalıdır. Hatalı kurulmuş bir kalıp veya eksik bağlanmış donatı, ilerleyen aşamalarda hem sıva ve tesviye maliyetlerini artırır hem de yapının statik güvenliğini riske atar. Deneyimli kalıpçı ekibimizle beton dökümü öncesinde tüm kontrolleri eksiksiz tamamlayarak sorunsuz bir taşıyıcı iskelet oluşturuyoruz."},
+      {"type": "h2", "text": "İklime Uygun Duvar Örme: Tuğla ve Ytong Çözümleri"},
+      {"type": "p", "text": "Duvar işçiliğinde kullanılacak malzeme, binanın ısı ve ses yalıtım performansını doğrudan belirler. Eskişehir’deki konut ve ticari yapılarda ihtiyaca göre:"},
+      {"type": "ul", "items": [
+        {"lead": "Ytong (Gazbeton) Duvar Örme:", "text": "Hafif yapısı ve yüksek ısı yalıtımı sayesinde kışın ısınma, yazın soğutma maliyetlerini düşürür; düzgün yüzeyiyle sıva aşamasında işçilikten tasarruf sağlar."},
+        {"lead": "Tuğla Duvar Uygulamaları:", "text": "Klasik ve dayanıklı yapısıyla iç bölme ve dış duvarlarda sağlam bir taşıyıcı altlık oluşturur."}
+      ]},
+      {"type": "p", "text": "Her iki uygulamada da derz boşlukları, şakül ayarı ve lento bağlantıları titizlikle yapılır; böylece ileride oluşabilecek sıva çatlaklarının önüne geçilir."},
+      {"type": "h2", "text": "Uzman Ekiple Çalışmanın Sağladığı Avantajlar"},
+      {"type": "p", "text": "Kaba inşaat sürecinde farklı iş kollarının birbiriyle uyumlu ilerlemesi, zaman kaybını ve bütçe aşımını önler. Eskişehir’de yürüttüğümüz projelerde:"},
+      {"type": "ol", "items": [
+        {"lead": "Planlı İş Takibi:", "text": "Kalıp, duvar ve sonraki ince işler (sıva, fayans, alçı) arasında kopukluk yaşanmaz."},
+        {"lead": "Doğru Malzeme ve Fire Kontrolü:", "text": "Proje metrajına uygun hesaplama yapılarak gereksiz malzeme israfının önüne geçilir."},
+        {"lead": "Zamanında Teslim:", "text": "Şantiye programına sadık kalınarak işler belirlenen takvimde tamamlanır."}
+      ]},
+      {"type": "p", "text": "Eskişehir’de kaba inşaat, tuğla veya ytong duvar örme işleriniz için yerinde keşif ve net metrajlı fiyat teklifi almak üzere bizimle iletişime geçebilirsiniz."}
+    ]
+  }
+]

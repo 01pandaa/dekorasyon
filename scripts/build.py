@@ -20,6 +20,7 @@ locations = load_data("locations.json")
 faqs = load_data("faq.json")
 service_content = load_data("service-content.json")
 projects = load_data("projects.json")
+articles = load_data("articles.json")
 region = locations["region"]
 districts = locations["districts"]
 services = site["services"]
@@ -126,7 +127,7 @@ def person_node(organization_id, root):
     return {"@type": "Person", "@id": root + "#kurucu", "name": founder["name"], "jobTitle": founder.get("job_title", "Kurucu"), "description": founder.get("bio", ""), "url": root + "#kurucu", "worksFor": {"@id": organization_id}}
 
 
-def structured_data(title, description, path, breadcrumbs, service=None, faq_list=None):
+def structured_data(title, description, path, breadcrumbs, service=None, faq_list=None, article=None):
     root = canonical()
     url = canonical(path)
     organization_id = root + "#isletme"
@@ -144,6 +145,9 @@ def structured_data(title, description, path, breadcrumbs, service=None, faq_lis
     if service:
         graph.append({"@type": "Service", "@id": url + "#service", "name": title.split(" | ")[0], "alternateName": service.get("aliases", []), "serviceType": service["name"], "description": description, "url": url, "provider": {"@id": organization_id}, "areaServed": {"@type": "AdministrativeArea", "name": "Eskişehir"}})
         graph[2]["mainEntity"] = {"@id": url + "#service"}
+    if article:
+        graph.append({"@type": "Article", "@id": url + "#article", "headline": article["title"], "description": description, "inLanguage": "tr-TR", "datePublished": article["published"], "dateModified": article.get("updated", article["published"]), "image": root + OG_IMAGE, "url": url, "mainEntityOfPage": {"@id": url + "#webpage"}, "author": {"@id": organization_id}, "publisher": {"@id": organization_id}})
+        graph[2]["mainEntity"] = {"@id": url + "#article"}
     if faq_list:
         graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [{"@type": "Question", "name": item["question"], "acceptedAnswer": {"@type": "Answer", "text": item["answer"]}} for item in faq_list]})
     return json_script({"@context": "https://schema.org", "@graph": graph})
@@ -153,10 +157,10 @@ def breadcrumb(items):
     return '<nav class="container breadcrumb" aria-label="Sayfa yolu">' + ' <span aria-hidden="true">/</span> '.join(f'<a href="{esc(route_url(path))}">{esc(name)}</a>' if i < len(items) - 1 else f'<span aria-current="page">{esc(name)}</span>' for i, (name, path) in enumerate(items)) + '</nav>'
 
 
-def page(title, description, content, path="", breadcrumbs=None, service=None, district=None, faq_list=None, not_found=False):
+def page(title, description, content, path="", breadcrumbs=None, service=None, district=None, faq_list=None, not_found=False, article=None):
     robots = "index, follow" if site.get("indexable") and not not_found else "noindex, follow"
     canonical_tag = '' if not_found else f'<link rel="canonical" href="{esc(canonical(path))}">'
-    schema = '' if not_found else structured_data(title, description, path, breadcrumbs, service, faq_list)
+    schema = '' if not_found else structured_data(title, description, path, breadcrumbs, service, faq_list, article)
     return f'''<!doctype html>
 <html lang="tr">
 <head>
@@ -166,7 +170,7 @@ def page(title, description, content, path="", breadcrumbs=None, service=None, d
   <meta name="description" content="{esc(description)}">
   <meta name="robots" content="{robots}">
   {canonical_tag}
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{'article' if article else 'website'}">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="{esc(site['brand'])}">
   <meta property="og:title" content="{esc(title)}">
@@ -193,7 +197,7 @@ def page(title, description, content, path="", breadcrumbs=None, service=None, d
       <a class="brand" href="/" aria-label="Eskişehir Yapı Dekorasyon ana sayfa"><span class="brand-mark" aria-hidden="true">YD</span><span class="brand-copy"><strong>{esc(site['brand'])}</strong><span>{esc(site['tagline'])}</span></span></a>
       <button class="menu-button" type="button" data-menu-button aria-label="Menüyü aç" aria-controls="site-navigation" aria-expanded="false">☰</button>
       <nav class="nav-links" id="site-navigation" data-nav-links aria-label="Ana menü">
-        <a href="/#hizmetler">Hizmetler</a><a href="/sss/">SSS</a><a href="/#bolgeler">Hizmet Bölgeleri</a><a href="/#surec">Süreç</a><a href="/#kurucu">Kurucu</a><a class="nav-quote" href="/#teklif">Teklif iste</a>
+        <a href="/#hizmetler">Hizmetler</a>{'<a href="/#rehber">Rehber</a>' if articles else ''}<a href="/sss/">SSS</a><a href="/#bolgeler">Hizmet Bölgeleri</a><a href="/#surec">Süreç</a><a href="/#kurucu">Kurucu</a><a class="nav-quote" href="/#teklif">Teklif iste</a>
       </nav>
     </div>
   </header>
@@ -311,6 +315,59 @@ def local_notes():
     return '<div class="local-notes">' + "".join(f'<article class="local-note"><h3>{esc(name)}</h3><p>{esc(text)}</p></article>' for name, text in LOCAL_NOTES) + '</div>'
 
 
+def article_path(article):
+    return article["slug"]
+
+
+def article_cards(items):
+    return "".join(f'''<a class="card" href="{route_url(article_path(a))}"><span class="card-icon" aria-hidden="true">▥</span><div><h3>{esc(a.get('short_title', a['title']))}</h3><p>{esc(a['summary'])}</p></div><span class="card-link">Yazıyı oku →</span></a>''' for a in items)
+
+
+def article_section():
+    if not articles:
+        return ""
+    return f'<section class="section" id="rehber"><div class="container"><div class="section-head"><div><div class="section-kicker">Rehber</div><h2>Uygulama notları ve rehber yazılar.</h2></div><p>Kaba inşaattan ince işlere, işe başlamadan önce bilmeniz gerekenleri derlediğimiz yazılar.</p></div><div class="cards">{article_cards(articles)}</div></div></section>'
+
+
+def article_links_for(service):
+    related = [a for a in articles if service["slug"] in a.get("related_services", [])]
+    if not related:
+        return ""
+    return '<h3>İlgili rehber</h3><div class="mini-links">' + "".join(f'<a href="{route_url(article_path(a))}">{esc(a.get("short_title", a["title"]))} →</a>' for a in related) + '</div>'
+
+
+def article_blocks(blocks):
+    def item(entry):
+        return f'<li><strong>{esc(entry["lead"])}</strong> {esc(entry["text"])}</li>' if isinstance(entry, dict) else f'<li>{esc(entry)}</li>'
+    out = []
+    for block in blocks:
+        kind = block["type"]
+        if kind == "h2":
+            out.append(f'<h2 class="content-heading">{esc(block["text"])}</h2>')
+        elif kind == "p":
+            out.append(f'<p>{esc(block["text"])}</p>')
+        elif kind in ("ul", "ol"):
+            out.append(f'<{kind} class="article-list">' + "".join(item(e) for e in block["items"]) + f'</{kind}>')
+        else:
+            raise ValueError(f'Unknown article block: {kind}')
+    return "".join(out)
+
+
+def build_article(article):
+    path = article_path(article)
+    trail = [("Ana sayfa", ""), (article.get("short_title", article["title"]), path)]
+    by_slug = {s["slug"]: s for s in services}
+    related = "".join(f'<a href="{route_url(service_path(by_slug[slug]))}">{esc(by_slug[slug]["name"])} →</a>' for slug in article.get("related_services", []))
+    published = date.fromisoformat(article["published"])
+    months = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+    content = f'''<main id="icerik">{breadcrumb(trail)}
+<section class="page-hero"><div class="container"><div class="eyebrow">Eskişehir · Rehber</div><h1>{esc(article['title'])}</h1><p class="lead">{esc(article['summary'])}</p><div class="actions"><a class="button primary" href="#teklif">Keşif ve teklif iste</a></div></div></section>
+<section class="section"><div class="container service-layout"><article class="content-card article-body"><p class="article-meta">{esc(site['brand'])} · <time datetime="{published.isoformat()}">{published.day} {months[published.month - 1]} {published.year}</time></p>{article_blocks(article['blocks'])}<div class="actions">{contact_block(placement='article', path=path)}</div></article>
+<aside class="info-box"><h2>İşinizi konuşalım</h2><p>Yerinde keşif ve metrajlı teklif için işin türünü, ilçenizi ve yaklaşık ölçüyü paylaşın.</p><div class="actions">{contact_block(placement='sidebar', path=path)}</div><a class="inline-link" href="#teklif">Teklif formunu doldur →</a><h3>İlgili hizmetler</h3><div class="mini-links">{related}</div><a class="inline-link" href="/sss/">Sık sorulan sorular →</a></aside></div></section>
+<section class="section quote-wrap"><div class="container">{quote_form(path=path)}</div></section></main>'''
+    write_page(path, page(article.get('seo_title', article['title']) + ' | ' + site['brand'], article['description'], content, path, trail, article=article))
+
+
 NUMBER_WORDS = {5: "beş", 6: "altı", 7: "yedi", 8: "sekiz", 9: "dokuz", 10: "on"}
 
 
@@ -322,6 +379,7 @@ def build_home():
 <div class="hero-card"><div class="blueprint" aria-hidden="true"></div><div class="hero-card-content"><div><span class="small-label">İşin başında netlik</span><h2>Önce ihtiyacı konuşalım.</h2><ol class="hero-steps"><li>Hizmet ve ilçe</li><li>Alan ve mevcut durum</li><li>Kapsam ve çalışma planı</li></ol></div><div class="hero-card-footer"><span>{esc(service_labels())}</span></div></div></div></div></section>
 <section class="section" id="hizmetler"><div class="container"><div class="section-head"><div><div class="section-kicker">Hizmetlerimiz</div><h2>İhtiyacınıza göre {NUMBER_WORDS.get(len(services), len(services))} hizmet.</h2></div><p>Her hizmetin hazırlığı, malzemesi ve uygulama süreci farklıdır. İlgili sayfada kapsamı, teklif öncesinde gereken bilgileri ve sık sorulan soruları inceleyebilirsiniz.</p></div><div class="cards">{service_cards()}</div></div></section>
 {gallery_section}
+{article_section()}
 <section class="section" id="surec"><div class="container split"><div><div class="section-kicker">Çalışma yaklaşımı</div><h2>İşin kapsamı baştan belli olsun.</h2><p class="lead">Bir teklifi değerlendirirken yapılacak uygulamayı, hazırlık işlerini ve malzeme teminini birlikte konuşmak gerekir.</p></div><div class="panel"><h3>Görüşmede neleri netleştirelim?</h3>{list_items(['İlçe, mahalle ve uygulama alanının mevcut durumu', 'Hazırlık, söküm ve tamamlayıcı işlerin kapsamı', 'Malzeme seçimi ve temin sorumluluğu', 'Uygun keşif zamanı, çalışma planı ve teslim kapsamı'])}</div></div></section>
 <section class="section" id="bolgeler"><div class="container"><div class="section-head"><div><div class="section-kicker">Eskişehir ilçeleri</div><h2>İlçenizi ve hizmetinizi seçin.</h2></div><p>İlçe başlığına dokunarak ilgili hizmete ulaşabilirsiniz. Mahalle, işin kapsamı ve ulaşım koşullarını paylaşarak hizmet uygunluğunu ve çalışma planını görüşmede teyit edin.</p></div>{local_notes()}<div class="district-grid">{home_districts()}</div></div></section>
 {founder_section()}
@@ -346,7 +404,7 @@ def build_service(service):
 {project_gallery(service)}
 <h2 class="content-heading">{esc(service['name'])} hakkında sorular</h2><div class="faq-list service-faq">{faq_items(data['faqs'])}</div>
 <h2 class="content-heading">Eskişehir ilçelerinde teklif talebi</h2><p>İlçenizi seçip işin bulunduğu mahalleyi görüşmede paylaşın. Hizmet uygunluğu ve çalışma takvimi işin kapsamına göre netleştirilir.</p><div class="location-grid">{location_cards(service)}</div></article>
-<aside class="info-box"><h2>İşinizi konuşalım</h2><p>{esc(service['short'])} Yaklaşık ölçü ve mevcut durum fotoğraflarıyla ön görüşmeyi başlatabilirsiniz.</p><div class="actions">{contact_block(service, placement='sidebar', path=path)}</div><a class="inline-link" href="#teklif">Teklif formunu doldur →</a><h3>Diğer hizmetler</h3><div class="mini-links">{service_links_for(service)}</div><a class="inline-link" href="/sss/">Tüm sık sorulan sorular →</a></aside></div></section>
+<aside class="info-box"><h2>İşinizi konuşalım</h2><p>{esc(service['short'])} Yaklaşık ölçü ve mevcut durum fotoğraflarıyla ön görüşmeyi başlatabilirsiniz.</p><div class="actions">{contact_block(service, placement='sidebar', path=path)}</div><a class="inline-link" href="#teklif">Teklif formunu doldur →</a><h3>Diğer hizmetler</h3><div class="mini-links">{service_links_for(service)}</div>{article_links_for(service)}<a class="inline-link" href="/sss/">Tüm sık sorulan sorular →</a></aside></div></section>
 <section class="section quote-wrap"><div class="container">{quote_form(service, path=path)}</div></section></main>'''
     write_page(path, page(title + ' | ' + site['brand'], data['description'], content, path, trail, service, faq_list=data['faqs']))
 
@@ -389,6 +447,8 @@ def build_robots_and_sitemap():
     updated = site.get('content_updated', '')
     lastmod = f'<lastmod>{date.fromisoformat(updated).isoformat()}</lastmod>' if updated else ''
     entries = '\n'.join(f'  <url><loc>{esc(canonical(path))}</loc>{lastmod}</url>' for path in paths)
+    if site.get('indexable') and articles:
+        entries += '\n' + '\n'.join(f'  <url><loc>{esc(canonical(article_path(a)))}</loc><lastmod>{date.fromisoformat(a.get("updated", a["published"])).isoformat()}</lastmod></url>' for a in articles)
     (DIST / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + '\n</urlset>\n', encoding='utf-8')
 
 
@@ -416,6 +476,8 @@ def main():
         (DIST / 'CNAME').write_text(site['custom_domain'].strip() + '\n', encoding='utf-8')
     build_home()
     build_faq()
+    for article in articles:
+        build_article(article)
     for service in services:
         build_service(service)
         for district in districts:
