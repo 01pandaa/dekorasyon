@@ -369,7 +369,7 @@ def build_article(article):
 <section class="section"><div class="container service-layout"><article class="content-card article-body"><p class="article-meta">{esc(site['brand'])} · <time datetime="{published.isoformat()}">{published.day} {months[published.month - 1]} {published.year}</time></p>{article_blocks(article['blocks'])}<div class="actions">{contact_block(placement='article', path=path)}</div></article>
 <aside class="info-box"><h2>İşinizi konuşalım</h2><p>Yerinde keşif ve metrajlı teklif için işin türünü, ilçenizi ve yaklaşık ölçüyü paylaşın.</p><div class="actions">{contact_block(placement='sidebar', path=path)}</div><a class="inline-link" href="#teklif">Teklif formunu doldur →</a><h3>İlgili hizmetler</h3><div class="mini-links">{related}</div><a class="inline-link" href="/sss/">Sık sorulan sorular →</a></aside></div></section>
 <section class="section quote-wrap"><div class="container">{quote_form(path=path)}</div></section></main>'''
-    write_page(path, page(article.get('seo_title', article['title']) + ' | ' + site['brand'], article['description'], content, path, trail, article=article))
+    write_page(path, page(article['seo_title'] if article.get('seo_title') else article['title'] + ' | ' + site['brand'], article['description'], content, path, trail, article=article))
 
 
 NUMBER_WORDS = {5: "beş", 6: "altı", 7: "yedi", 8: "sekiz", 9: "dokuz", 10: "on"}
@@ -393,6 +393,21 @@ def build_home():
     write_page('', page(f'{site["brand"]} | Fayans, Duvar, Çatı, Alçı, Boya ve Tadilat', site["description"], content))
 
 
+CENTRAL_DISTRICTS = {"odunpazari", "tepebasi"}
+
+
+def team_note(data):
+    return f'<h3>Ekip ve çalışma düzeni</h3><p>{esc(data["team_note"])}</p>' if data.get("team_note") else ""
+
+
+def coverage_note(data, district):
+    coverage = data.get("coverage")
+    if not coverage:
+        return ""
+    text = coverage["central" if district["slug"] in CENTRAL_DISTRICTS else "remote"].format(district=district["name"])
+    return f'<p>{esc(text)}</p>'
+
+
 def build_service(service):
     path = service_path(service)
     data = service_content[service["slug"]]
@@ -401,7 +416,7 @@ def build_service(service):
     steps = ''.join(f'<li><h3>{esc(step["title"])}</h3><p>{esc(step["text"])}</p></li>' for step in data["process"])
     content = f'''<main id="icerik">{breadcrumb(trail)}
 <section class="page-hero"><div class="container"><div class="eyebrow">Eskişehir · Hizmetler</div><h1>{esc(title)}</h1><p class="lead">{esc(data['intro'])}</p><div class="actions"><a class="button primary" href="#teklif">Bu iş için teklif iste</a><a class="button secondary" href="#kapsam">İş kapsamını incele</a></div></div></section>
-<section class="section"><div class="container service-layout"><article class="content-card"><h2 id="kapsam">{esc(data['scope_title'])}</h2>{list_items(data['scope'])}<p>{esc(data['detail'])}</p>
+<section class="section"><div class="container service-layout"><article class="content-card"><h2 id="kapsam">{esc(data['scope_title'])}</h2>{list_items(data['scope'])}<p>{esc(data['detail'])}</p>{team_note(data)}
 <h2 class="content-heading">Uygulama süreci nasıl planlanır?</h2><ol class="process-list">{steps}</ol>
 <h2 class="content-heading">Fiyatı hangi unsurlar etkiler?</h2><p>Teklifleri aynı iş kapsamı üzerinden karşılaştırın. İşçilik, malzeme ve ek hazırlıkların hangilerinin dahil olduğunu görüşmede netleştirin.</p>{list_items(data['pricing'])}
 <h2 class="content-heading">Teklif öncesinde hazırlayabilecekleriniz</h2>{list_items(data['preparation'])}
@@ -422,7 +437,7 @@ def build_district(service, district):
     description = f'{district["name"]}, Eskişehir {tr_lower(service["name"])} talebiniz için iş kapsamı, hazırlık ve teklif bilgileri. İlçe ve işinizi paylaşarak telefon veya WhatsApp ile ulaşın.'
     content = f'''<main id="icerik">{breadcrumb(trail)}
 <section class="page-hero"><div class="container"><div class="eyebrow">{esc(district['name'])} · Eskişehir</div><h1>{esc(title)}</h1><p class="lead">{esc(district['name'])} için {esc(tr_lower(service['name']))} arıyorsanız, yapılacak işi ve bulunduğunuz mahalleyi paylaşarak teklif görüşmesini başlatabilirsiniz. İş kapsamını, hizmet uygunluğunu ve çalışma zamanını birlikte netleştirelim.</p><div class="actions"><a class="button primary" href="#teklif">{esc(district['name'])} için teklif iste</a></div></div></section>
-<section class="section"><div class="container service-layout"><article class="content-card"><h2>{esc(data['scope_title'])}</h2>{list_items(data['scope'])}<p>{esc(data['district_note'])}</p>
+<section class="section"><div class="container service-layout"><article class="content-card"><h2>{esc(data['scope_title'])}</h2>{list_items(data['scope'])}<p>{esc(data['district_note'])}</p>{coverage_note(data, district)}
 <h2 class="content-heading">{esc(district['name'])} için görüşmeye hazırlık</h2>{list_items(data['preparation'])}<p>Mahalle, uygulama yapılacak kat ve alana erişim bilgilerini de paylaşın. Yerinde inceleme gerekip gerekmediği ve uygun çalışma planı bu bilgilerle değerlendirilir.</p>
 <h2 class="content-heading">Teklifin kapsamını birlikte netleştirelim</h2><p>İşçilik ve malzemenin yanında hazırlık, taşıma ve tamamlayıcı işlerin dahil olup olmadığını konuşun. Kesin fiyat ve süre, alanın durumu ve seçilecek uygulama belirlenmeden netleşmez.</p><a class="inline-link" href="{route_url(city_path)}">Eskişehir {esc(service['name'])}: ayrıntılı uygulama ve fiyat etkenleri →</a>
 {project_gallery(service, district)}

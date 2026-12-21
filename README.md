@@ -14,7 +14,7 @@ Python 3.10 veya üzeri yeterlidir; harici Python paketi gerekmez.
     node --check assets/script.js
     node scripts/check_interactions.mjs
 
-Çıktı: 123 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
+Çıktı: 126 içerik sayfası, ayrı 404 sayfası, sitemap.xml ve robots.txt.
 dist/ derleme çıktısıdır; kaynak kontrolüne eklenmez.
 
 ## İçerik dosyaları
@@ -66,6 +66,12 @@ Telefon: 0543 371 99 72. Telefon bağlantılarında +905433719972, WhatsApp bağ
 - Kaba İnşaat sekizinci ana hizmet olarak eklendi (kalıp, demir donatı, tuğla ve ytong duvar örme); ana hizmet sayfası ve 14 ilçe sayfası üretime alındı (108 → 123 sayfa).
 - Türkçe küçük harf dönüşümü düzeltildi (İ → i); "Çatı İşleri" ilçe sayfalarındaki hatalı karakter giderildi.
 - Yeni yazı için data/articles.json içine slug, title, short_title, description, summary, published, related_services ve blocks (p, h2, ul, ol) alanlarıyla kayıt ekleyin.
+
+## 21 Aralık 2026 düzenlemesi
+
+- Üç rehber yazısı eklendi: fayansçı–seramikçi, duvar örme ve boya–fayans–duvar tek ekip (123 → 126 sayfa). seo_title alanı varsa sayfa başlığı olarak aynen kullanılır.
+- Fayans, Duvar ve Boya Badana hizmetlerinin kapsam listeleri güncellendi; hizmet sayfalarına team_note (ekip ve çalışma düzeni) paragrafı eklendi.
+- Bu üç hizmetin ilçe sayfalarına coverage notu eklendi: Odunpazarı ve Tepebaşı için merkez ilçe metni, diğer ilçeler için "büyük işlerde geliyoruz" metni (scripts/build.py içindeki CENTRAL_DISTRICTS).
 
 ## Ölçüm ve eksik işletme bilgileri
 

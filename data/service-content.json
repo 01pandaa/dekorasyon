@@ -1,10 +1,12 @@
 {
   "fayans-ustasi": {
     "intro": "Banyo, mutfak, balkon veya zemin yenilemesinde fayans seçimi kadar alt yüzeyin durumu da önemlidir. Eskişehir fayans ustası talebiniz için alanı, mevcut kaplamayı ve istediğiniz değişikliği birlikte değerlendirelim. Söküm, yüzey hazırlığı, döşeme ve derz işlerinin hangilerinin teklife dahil olacağını baştan netleştirebilirsiniz.",
-    "description": "Eskişehir fayans ustası: banyo, mutfak ve zemin için fayans döşeme, yüzey hazırlığı ve derz işleri. İşinizi anlatın, telefon veya WhatsApp ile teklif isteyin.",
+    "description": "Eskişehir fayans ustası ve seramikçi: banyo, mutfak, balkon ve iş yeri için fayans–seramik döşeme, yüzey hazırlığı ve derz işleri. Fotoğraf gönderin, teklif isteyin.",
     "scope_title": "Fayans işinde hangi uygulamalar değerlendirilir?",
     "scope": [
       "Banyo ve mutfak duvarları ile zeminlerde seramik veya fayans döşeme",
+      "Mutfakta tezgâh arası fayansı",
+      "Balkon, teras, koridor, iş yeri ve dükkân zemin kaplamaları",
       "Mevcut kaplamanın sökülmesi ve uygulama yüzeyinin hazırlanması",
       "Kırık veya gevşeyen kaplamaların durumuna göre kısmi yenileme",
       "Derz, köşe, süpürgelik ve birleşim noktalarının tamamlanması"
@@ -51,14 +53,21 @@
         "question": "Fayans döşendikten sonra alan ne zaman kullanılır?",
         "answer": "Kullanım zamanı uygulanan ürünlere, ortam koşullarına ve yapılan işe göre değişir. Yapıştırıcı, derz veya yalıtım ürünlerinin üretici talimatları dikkate alınarak teslim sırasında bilgi verilmelidir."
       }
-    ]
+    ],
+    "team_note": "İşi tek usta değil, yardımcılı bir ekip yürütür. Harç, taşıma ve kesim hazırlığını yardımcılar üstlendiği için küçük banyo tadilatları da metrekaresi büyük seramik işleri de yarım kalmadan ilerler. İlk sıra teraziye alınır, derz aralıkları derz artısıyla ayarlanır; büyük ebatlı seramiklerde kesim ve yapıştırma daha fazla özen ister, süreyi buna göre konuşuruz.",
+    "coverage": {
+      "central": "{district} merkez ilçe olduğu için küçük tadilatlar dahil işlere kısa sürede geliyoruz. Mahalleyi ve işin yaklaşık ölçüsünü paylaşmanız yeterli.",
+      "remote": "{district} merkez dışındaki ilçelerden. Metrajı büyük, yüklü işlerde buraya da ekipçe geliyoruz; küçük işler için uygunluğu önce telefonda konuşalım."
+    }
   },
   "duvar-ustasi": {
     "intro": "Yeni bir duvar yapılması ile mevcut duvarın onarılması farklı hazırlıklar gerektirir. Eskişehir duvar ustası talebinizde duvarın konumunu, yaklaşık ölçülerini ve yapılacak değişikliği paylaşarak başlayabilirsiniz. Örme, yüzey tamiri ve tamamlayıcı sıva işlerinin kapsamını ayrı ayrı netleştirmek, teklifleri karşılaştırmanızı kolaylaştırır.",
-    "description": "Eskişehir duvar ustası: duvar örme, onarım ve yüzey hazırlığı için kapsamı netleştirin. Ölçü ve iş bilgilerinizi paylaşarak telefon veya WhatsApp ile ulaşın.",
+    "description": "Eskişehir duvar ustası: tuğla, briket ve gazbeton (ytong) ile duvar örme, bölme duvar ve onarım. Ölçü ve iş bilgilerinizi paylaşın, telefon veya WhatsApp ile ulaşın.",
     "scope_title": "Duvar işinde hangi ihtiyaçlar değerlendirilir?",
     "scope": [
-      "Yapı içi duvar örme ve bölme ihtiyaçlarının değerlendirilmesi",
+      "Daire, ofis ve dükkânlarda tuğla veya gazbeton (ytong) ile bölme duvar örme",
+      "Banyo ve mutfak duvarlarının örülüp fayans–seramik uygulamasına hazırlanması",
+      "Bahçe, depo ve arsa çevresi için tuğla veya briket duvar",
       "Mevcut duvarda yüzey onarımı ve uygulama hazırlığı",
       "Kapı ve pencere çevresi gibi birleşim detaylarının ele alınması",
       "Duvar işini takip edecek sıva, alçı veya boya hazırlığının planlanması"
@@ -105,7 +114,12 @@
         "question": "Duvar işi için hangi ölçüler gerekir?",
         "answer": "Yaklaşık uzunluk ve yükseklik, varsa kapı veya pencere açıklıkları ve uygulama yapılacak alanın fotoğrafları ön görüşme için yararlıdır. Kesin kapsam yerindeki koşullara göre netleşir."
       }
-    ]
+    ],
+    "team_note": "Duvar işine usta ve yardımcılar birlikte gelir. Malzeme ölçüye göre hesaplanır ki ne eksik kalsın ne de gereksiz artsın. Duvar köşelerden başlanıp ip çekilerek örülür, birkaç sırada bir şakül kontrol edilir; şakülünde olmayan duvar sonradan sıvada ve fayansta fazladan malzeme ve işçilik demektir.",
+    "coverage": {
+      "central": "{district} merkez ilçe olduğu için küçük tadilatlar dahil işlere kısa sürede geliyoruz. Mahalleyi ve işin yaklaşık ölçüsünü paylaşmanız yeterli.",
+      "remote": "{district} merkez dışındaki ilçelerden. Metrajı büyük, yüklü işlerde buraya da ekipçe geliyoruz; küçük işler için uygunluğu önce telefonda konuşalım."
+    }
   },
   "kaba-insaat": {
     "intro": "Kaba inşaat; kalıp, demir donatı ve duvar örme gibi yapının iskeletini ve bölmelerini oluşturan işleri kapsar. Eskişehir kaba inşaat talebinizde projenizi, yapının kat ve alan bilgilerini ve hangi iş kalemlerini istediğinizi paylaşarak başlayabilirsiniz. Kalıp ve donatı işçiliği ile tuğla veya ytong duvar örme kapsamını ayrı ayrı netleştirmek, metrajlı teklifin doğru hazırlanmasını sağlar.",
@@ -336,7 +350,9 @@
     "description": "Eskişehir boya badana ustası: iç ve dış cephe, yüzey hazırlığı ve boya işleri için kapsamı görüşün. İlçe ve alan bilgisiyle telefon veya WhatsApp'tan ulaşın.",
     "scope_title": "Boya badana teklifinde hangi işler konuşulur?",
     "scope": [
-      "İç mekan duvar ve tavan boya uygulamaları",
+      "Daire, villa ve ofislerde iç mekan duvar ve tavan boyası",
+      "Tadilat ve duvar örme sonrası alçı tamiratı ve boya yenileme",
+      "Banyo ve mutfakta fayans–seramik döşeme sonrası tavan ve duvar boyası",
       "Uygun kapsam ve erişim koşullarıyla dış cephe boya ihtiyaçları",
       "Yüzey tamiri, zımpara ve gerekli astar hazırlığı",
       "Zemin, eşya ve birleşim noktalarının korunması ile teslim temizliği"
@@ -383,7 +399,12 @@
         "question": "Boya badana kaç gün sürer?",
         "answer": "Süre; alan, hazırlık ve tamir ihtiyacı, eşya durumu, ürünlerin kuruma aralıkları ve uygulama kapsamına göre değişir. Takvim, işin ayrıntıları değerlendirildikten sonra belirlenir."
       }
-    ]
+    ],
+    "team_note": "Boyaya yardımcılarla birlikte geliriz. Önce eşya ve zemin örtülür, çatlak ve pürüzler alçıyla düzeltilip zımparalanır, boyaya ondan sonra geçilir. Aynı ekip duvar örme ve fayans–seramik işlerini de yaptığı için tadilatlarda işler tek takvimde ilerler; bir ustanın bitmesini bekleyip diğerini ayrıca aramanız gerekmez.",
+    "coverage": {
+      "central": "{district} merkez ilçe olduğu için küçük tadilatlar dahil işlere kısa sürede geliyoruz. Mahalleyi ve işin yaklaşık ölçüsünü paylaşmanız yeterli.",
+      "remote": "{district} merkez dışındaki ilçelerden. Metrajı büyük, yüklü işlerde buraya da ekipçe geliyoruz; küçük işler için uygunluğu önce telefonda konuşalım."
+    }
   },
   "tadilat-dekorasyon": {
     "intro": "Bir odanın yenilenmesinden komple daire, ev veya iş yeri tadilatına kadar birden fazla iş kaleminin birlikte yürüdüğü işlerde sıralama ve kapsam belirleyicidir. Eskişehir tadilat ve dekorasyon talebinizde yenilenecek alanları, mevcut durumu ve beklentinizi paylaşın; söküm, kaba işler, yüzey hazırlığı ve son kat uygulamalarını tek bir plan içinde birlikte netleştirelim.",
